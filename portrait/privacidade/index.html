@@ -351,7 +351,7 @@
     </header>
 
     <div class="content-wrap">
-        <p class="update-date">Última atualização: 18 de maio de 2026</p>
+        <p class="update-date">Última atualização: 6 de dezembro de 2026</p>
 
         <div class="privacy-badge">
             <p><strong>🔒 Resumo de Privacidade:</strong> O Portrait foi projetado com privacidade em primeiro lugar. Suas fotos NUNCA saem do seu dispositivo. Não coletamos, armazenamos ou compartilhamos suas imagens. Tudo funciona localmente.</p>
@@ -376,7 +376,7 @@
         </ul>
 
         <h2>3. Dados que Coletamos</h2>
-        <p>O Portrait coleta apenas dados mínimos e essenciais para funcionar:</p>
+        <p>O Portrait guarda apenas dados mínimos, essenciais para funcionar, e nenhum deles é enviado para a Connecti:</p>
 
         <div class="table-wrap">
             <table>
@@ -386,18 +386,23 @@
                     <th>Armazenamento</th>
                 </tr>
                 <tr>
-                    <td><strong>Data de instalação</strong></td>
-                    <td>Calcular período de teste grátis (15 dias)</td>
+                    <td><strong>Data de início do teste</strong></td>
+                    <td>Calcular o período de teste grátis (15 dias)</td>
                     <td>Local (Keychain do iOS)</td>
                 </tr>
                 <tr>
-                    <td><strong>Preferências do app</strong></td>
-                    <td>Salvar configurações (álbuns, molduras, timer, etc.)</td>
+                    <td><strong>Fotos e álbuns escolhidos</strong></td>
+                    <td>Saber o que mostrar no porta-retrato (apenas os identificadores internos do iOS, não as fotos)</td>
                     <td>Local (UserDefaults do iOS)</td>
                 </tr>
                 <tr>
-                    <td><strong>Status da compra</strong></td>
-                    <td>Verificar se o premium foi desbloqueado</td>
+                    <td><strong>Preferências do app</strong></td>
+                    <td>Salvar configurações (molduras, tempo de cada foto, modo noturno, vídeos etc.)</td>
+                    <td>Local (UserDefaults do iOS)</td>
+                </tr>
+                <tr>
+                    <td><strong>Compras (teste e desbloqueio)</strong></td>
+                    <td>Verificar se o teste está ativo e se o desbloqueio foi comprado</td>
                     <td>Apple (StoreKit)</td>
                 </tr>
             </table>
@@ -418,8 +423,9 @@
 
         <h3>4.2. Permissões Solicitadas</h3>
         <ul>
-            <li><strong>Leitura de Fotos:</strong> Para exibir imagens no slideshow</li>
-            <li><strong>Adicionar Fotos (opcional):</strong> Para criar álbuns compartilhados</li>
+            <li><strong>Leitura de Fotos:</strong> Para exibir no porta-retrato as fotos e vídeos que você escolher</li>
+            <li><strong>Adicionar Fotos:</strong> Para criar o álbum "Portrait" na sua biblioteca</li>
+            <li><strong>Acesso limitado:</strong> Se você permitir acesso apenas a algumas fotos, o App vê somente essas fotos</li>
         </ul>
         <p>Você pode revogar essas permissões a qualquer momento em: <strong>Ajustes &gt; Portrait &gt; Fotos</strong></p>
 
@@ -456,7 +462,7 @@
         <p><strong>A Connecti NÃO compartilha seus dados com terceiros.</strong> Ponto final.</p>
         <p>Os únicos parceiros envolvidos são:</p>
         <ul>
-            <li><strong>Apple:</strong> Para distribuição (App Store) e compras (StoreKit)</li>
+            <li><strong>Apple:</strong> Para distribuição (App Store), compras e teste grátis (StoreKit) e sincronização de álbuns (iCloud Fotos)</li>
         </ul>
         <p>Nenhum outro terceiro tem acesso aos seus dados.</p>
 
@@ -465,8 +471,7 @@
         <ul>
             <li>✅ Dados armazenados localmente com criptografia do iOS</li>
             <li>✅ Keychain protegido por senha/biometria do dispositivo</li>
-            <li>✅ Nenhuma comunicação com servidores externos</li>
-            <li>✅ Código auditável (disponível mediante solicitação)</li>
+            <li>✅ Nenhuma comunicação com servidores da Connecti (o App só se comunica com a Apple, para compras e iCloud)</li>
             <li>✅ Sem login ou criação de conta</li>
         </ul>
 
@@ -484,7 +489,7 @@
         <ul>
             <li><strong>Acesso:</strong> Ver quais dados estão armazenados (tudo é local no seu dispositivo)</li>
             <li><strong>Correção:</strong> Alterar configurações a qualquer momento no app</li>
-            <li><strong>Exclusão:</strong> Desinstalar o app remove todos os dados</li>
+            <li><strong>Exclusão:</strong> Desinstalar o app remove os dados locais, exceto a data de início do teste (veja o item 12)</li>
             <li><strong>Portabilidade:</strong> Suas fotos permanecem na biblioteca do iOS</li>
             <li><strong>Oposição:</strong> Revogar permissões em Ajustes &gt; Portrait</li>
         </ul>
@@ -492,21 +497,21 @@
         <h2>12. Retenção de Dados</h2>
         <ul>
             <li>Dados locais: permanecem até você desinstalar o app</li>
-            <li>Data de instalação (Keychain): pode sobreviver à desinstalação do app</li>
-            <li>Status de compra: mantido pela Apple enquanto seu Apple ID existir</li>
+            <li>Data de início do teste (Keychain): pode sobreviver à desinstalação do app</li>
+            <li>Compras (teste e desbloqueio): mantidas pela Apple enquanto seu Apple ID existir</li>
         </ul>
-        <p>Para deletar completamente a data de instalação, você pode restaurar o dispositivo ou removê-la manualmente do Keychain do iOS.</p>
+        <p>Para apagar completamente a data de início do teste, você pode restaurar o dispositivo.</p>
 
         <h2>13. Atualizações desta Política</h2>
         <p>Podemos atualizar esta Política de Privacidade periodicamente. Quando isso acontecer:</p>
         <ul>
             <li>A data "Última atualização" no topo será alterada</li>
-            <li>Mudanças significativas serão notificadas no app</li>
+            <li>Mudanças significativas serão destacadas nesta página</li>
             <li>Você pode revisar a política a qualquer momento neste site</li>
         </ul>
 
         <h2>14. Transferência Internacional de Dados</h2>
-        <p>Como o Portrait não envia dados para servidores externos:</p>
+        <p>Como o Portrait não envia dados para servidores da Connecti:</p>
         <ul>
             <li>Não há transferência internacional de dados pessoais</li>
             <li>Seus dados permanecem no seu dispositivo (Brasil ou onde você estiver)</li>
@@ -539,8 +544,7 @@
         <p>Você pode verificar o que o Portrait faz:</p>
         <ul>
             <li>Analise as permissões solicitadas em Ajustes &gt; Portrait</li>
-            <li>Monitore o tráfego de rede (não verá nenhum)</li>
-            <li>Revise o código (disponível mediante NDA para auditores)</li>
+            <li>Monitore o tráfego de rede (não verá conexões com servidores da Connecti)</li>
         </ul>
     </div>
 
