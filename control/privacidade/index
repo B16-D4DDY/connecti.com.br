@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Política de Privacidade do Control: seus dados ficam no seu iPhone e no seu iCloud. Sem cadastro, sem servidor nosso, sem rastreamento.">
+<link rel="canonical" href="https://connecti.com.br/control/privacidade">
+<meta name="theme-color" content="#0F1E3C">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Control">
+<meta property="og:title" content="Política de Privacidade — Control">
+<meta property="og:description" content="Política de Privacidade do Control: seus dados ficam no seu iPhone e no seu iCloud. Sem cadastro, sem servidor nosso, sem rastreamento.">
+<meta property="og:url" content="https://connecti.com.br/control/privacidade">
+<meta property="og:image" content="https://connecti.com.br/control/imagens/og-7030.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O Control aberto na tela Resumo, com o gasto de cada categoria">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Política de Privacidade — Control">
+<meta name="twitter:description" content="Política de Privacidade do Control: seus dados ficam no seu iPhone e no seu iCloud. Sem cadastro, sem servidor nosso, sem rastreamento.">
+<meta name="twitter:image" content="https://connecti.com.br/control/imagens/og-7030.jpg">
+<title>Política de Privacidade — Control</title>
+<link rel="icon" type="image/jpeg" href="imagens/logo-7030.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #0F1E3C; --blue: #1D4ED8; --bright: #3B82F6;
+    --gold: #F59E0B; --white: #FFFFFF; --gray: #94A3B8; --green: #10B981;
+  }
+  body { font-family: 'DM Sans', sans-serif; background: var(--navy); color: var(--white); overflow-x: hidden; }
+
+  nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 48px; position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    backdrop-filter: blur(20px); background: rgba(15,30,60,0.85);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.2rem; text-decoration: none; color: var(--white); }
+  .nav-logo span { color: var(--gold); }
+  .nav-back {
+    color: rgba(255,255,255,0.5); font-size: 0.875rem; text-decoration: none;
+    display: flex; align-items: center; gap: 6px; transition: color 0.2s;
+  }
+  .nav-back:hover { color: white; }
+
+  .container { max-width: 760px; margin: 0 auto; padding: 120px 48px 80px; }
+
+  .doc-header { margin-bottom: 56px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .doc-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(245,158,11,0.12); border: 1px solid rgba(245,158,11,0.3);
+    color: var(--gold); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em;
+    text-transform: uppercase; padding: 6px 14px; border-radius: 100px; margin-bottom: 20px;
+  }
+  .doc-title { font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; margin-bottom: 16px; }
+  .doc-meta { color: rgba(255,255,255,0.4); font-size: 0.875rem; }
+
+  .doc-body { display: flex; flex-direction: column; gap: 40px; }
+
+  .doc-section { }
+  .section-num {
+    font-family: 'Syne', sans-serif; font-size: 0.72rem; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold);
+    margin-bottom: 10px;
+  }
+  .section-title {
+    font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 700;
+    margin-bottom: 14px; color: var(--white);
+  }
+  .section-body { color: rgba(255,255,255,0.6); font-size: 0.95rem; line-height: 1.8; font-weight: 300; }
+  .section-body p { margin-bottom: 12px; }
+  .section-body p:last-child { margin-bottom: 0; }
+  .section-body ul { padding-left: 20px; margin: 12px 0; display: flex; flex-direction: column; gap: 8px; }
+  .section-body li { line-height: 1.7; }
+
+  .highlight-box {
+    background: rgba(16,185,129,0.06); border: 1px solid rgba(16,185,129,0.2);
+    border-radius: 14px; padding: 20px 24px; margin: 16px 0;
+    display: flex; gap: 14px; align-items: flex-start;
+  }
+  .highlight-icon { font-size: 1.3rem; flex-shrink: 0; margin-top: 2px; }
+  .highlight-text { color: rgba(255,255,255,0.7); font-size: 0.9rem; line-height: 1.7; }
+
+  .contact-box {
+    background: rgba(245,158,11,0.06); border: 1px solid rgba(245,158,11,0.2);
+    border-radius: 16px; padding: 28px;
+  }
+  .contact-box .section-title { color: var(--gold); margin-bottom: 16px; }
+  .contact-item { display: flex; gap: 10px; align-items: center; color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-bottom: 8px; }
+  .contact-item:last-child { margin-bottom: 0; }
+  .contact-label { color: rgba(255,255,255,0.35); font-size: 0.78rem; width: 80px; flex-shrink: 0; }
+  .contact-value a { color: var(--gold); text-decoration: none; }
+  .contact-value a:hover { text-decoration: underline; }
+
+  .divider { height: 1px; background: rgba(255,255,255,0.06); }
+
+  footer { border-top: 1px solid rgba(255,255,255,0.07); padding: 36px 48px; display: flex; justify-content: space-between; align-items: center; }
+  .footer-logo { font-family: 'Syne', sans-serif; font-weight: 800; }
+  .footer-logo span { color: var(--gold); }
+  .footer-links { display: flex; gap: 24px; }
+  .footer-links a { color: rgba(255,255,255,0.35); font-size: 0.78rem; text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: rgba(255,255,255,0.7); }
+  .footer-note { color: rgba(255,255,255,0.28); font-size: 0.78rem; }
+
+  @media (max-width: 768px) {
+    nav { padding: 18px 24px; }
+    .container { padding: 100px 24px 60px; }
+    footer { flex-direction: column; gap: 16px; text-align: center; padding: 28px 24px; }
+    .footer-links { flex-wrap: wrap; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/control/" class="nav-logo">Control<span>.</span></a>
+  <a href="/control/" class="nav-back">← Voltar ao site</a>
+</nav>
+
+<div class="container">
+  <div class="doc-header">
+    <div class="doc-badge">📄 Documento legal</div>
+    <h1 class="doc-title">Política de<br>Privacidade</h1>
+    <p class="doc-meta">Última atualização: dezembro de 2026 · Versão 1.0</p>
+  </div>
+
+  <div class="doc-body">
+
+    <div class="highlight-box">
+      <div class="highlight-icon">🔒</div>
+      <div class="highlight-text"><strong style="color:white">Resumo simples:</strong> O Control não coleta, não armazena e não compartilha nenhum dado pessoal. Seus dados ficam exclusivamente no seu iPhone e, se habilitado, no backup do seu próprio iCloud. Se você exportar um backup em arquivo, ele vai só para onde você escolher. Nenhum dado vai para servidores nossos. O Open Finance é opcional: se você o configurar, os dados do seu banco vão do Pluggy direto para o seu aparelho, sem passar por nós.</div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-num">01</div>
+      <div class="section-title">Sobre esta Política</div>
+      <div class="section-body">
+        <p>Esta Política de Privacidade descreve como o aplicativo Control — Gastos, orçamento e cartões ("App"), desenvolvido por Connect – Soluções em TI (CNPJ 20.770.172/0001-51), trata as informações dos seus usuários.</p>
+        <p>O App é distribuído para iPhone, pela App Store.</p>
+        <p>Ao utilizar o App, você concorda com os termos descritos neste documento.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">02</div>
+      <div class="section-title">Dados que NÃO coletamos</div>
+      <div class="section-body">
+        <p>O Control foi desenvolvido com privacidade como princípio central. Não coletamos:</p>
+        <ul>
+          <li>Nome, e-mail ou qualquer informação de identificação pessoal</li>
+          <li>Dados financeiros, bancários ou de cartão de crédito</li>
+          <li>Localização geográfica</li>
+          <li>Dados de uso, telemetria ou analytics</li>
+          <li>Informações do dispositivo</li>
+          <li>Imagens da câmera ou fotos da sua galeria</li>
+        </ul>
+        <p>O App não exige criação de conta ou cadastro de qualquer natureza.</p>
+        <p>Se você usar o Open Finance (seção 05), os dados do seu banco vão do Pluggy direto para o seu aparelho. Eles não passam por nós e nós não os recebemos.</p>
+        <p>O App armazena localmente algumas preferências de uso (aparência, feedback tátil, registro da forma de pagamento, antecedência de avisos e histórico de notificações). Essas preferências são técnicas e não contêm dados pessoais. Elas ficam no seu dispositivo; a antecedência dos avisos também é copiada para o seu iCloud, para acompanhar você ao trocar de iPhone.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">03</div>
+      <div class="section-title">Onde seus dados são armazenados</div>
+      <div class="section-body">
+        <p>Todos os dados que você insere no App (gastos, renda, cartões, categorias e orçamentos, recorrências e metas) são armazenados <strong style="color:white">exclusivamente no seu dispositivo</strong>, na área de armazenamento privada do App.</p>
+        <p>Se você estiver logado com uma conta Apple ID e tiver o iCloud habilitado, os dados podem ser copiados automaticamente para o seu iCloud privado. Essa cópia funciona como backup e restauração — útil ao reinstalar o app ou trocar de iPhone. Não há sincronização contínua entre dois dispositivos em uso simultâneo. Os dados no iCloud são gerenciados diretamente pela Apple, sob a Política de Privacidade da Apple, sem qualquer acesso por nossa parte.</p>
+        <p>Para que dois aparelhos não sobrescrevam o backup um do outro, o backup do iCloud registra um identificador aleatório, criado pelo próprio App, e o tipo do aparelho que o fez. Esse identificador não tem relação com o número de série do aparelho, com a sua conta Apple nem com qualquer dado pessoal: ele fica no seu dispositivo e no seu iCloud e nunca é enviado a nós.</p>
+        <p>Quando você lança um gasto pela leitura da nota fiscal (seção 04), o App guarda junto com o gasto a chave de acesso da nota, para não deixar a mesma nota ser lançada duas vezes. Para cada loja, guarda também a descrição e a categoria que você escolheu, para preencher a próxima nota da mesma loja. Essas informações ficam no seu dispositivo e entram no backup do iCloud, como os demais dados.</p>
+        <p><strong style="color:white">Cartão emprestado:</strong> se você marcar uma compra como de outra pessoa, o App guarda junto com a compra o nome que você digitou. Esse nome fica no seu dispositivo e entra no backup, como os demais dados, e só sai do aparelho se você tocar em Compartilhar para mandar a lista de compras a essa pessoa, pelo app que você escolher.</p>
+        <p><strong style="color:white">Backup em arquivo:</strong> em Configurações → Dados &amp; Backup, você pode exportar uma cópia dos seus dados (gastos, renda, cartões, categorias e orçamentos, metas, recorrências e o que o App aprendeu sobre as lojas das notas fiscais) num arquivo. O arquivo só é criado quando você toca em "Exportar". O App abre a folha de compartilhar do iOS para você escolher o destino (Arquivos, AirDrop, e-mail ou outro app), e a cópia temporária usada para isso é apagada do aparelho assim que a folha fecha.</p>
+        <p>O arquivo <strong style="color:white">não tem senha nem criptografia</strong>: quem tiver acesso a ele consegue ler os seus dados. Guarde-o num lugar seguro e envie só para você mesmo. Depois de sair do App, o arquivo segue as regras do lugar ou serviço que você escolheu.</p>
+        <p>Para importar, você escolhe o arquivo pelo seletor do sistema. O App lê apenas o arquivo escolhido e, depois da sua confirmação, substitui os dados do aparelho pelos do arquivo.</p>
+        <p><strong style="color:white">Open Finance:</strong> as credenciais ficam no Keychain do iOS e as transações trazidas do banco ficam no armazenamento local do App enquanto esperam revisão. Nenhum dos dois entra no backup do iCloud nem no backup em arquivo. O que você confirma vira gasto ou entrada comum e segue as regras acima (detalhes na seção 05).</p>
+        <p>Em nenhuma hipótese os dados são enviados para servidores próprios da Connect – Soluções em TI.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">04</div>
+      <div class="section-title">Leitura de nota fiscal</div>
+      <div class="section-body">
+        <p>O App pode ler o QR Code do cupom fiscal eletrônico (NFC-e ou CF-e) para preencher um gasto. Isso só acontece quando você toca em "Ler QR code nota fiscal" e escolhe uma das opções:</p>
+        <ul>
+          <li><strong style="color:white">Câmera:</strong> o App pede permissão para usar a câmera. As imagens são analisadas no próprio aparelho apenas para encontrar o QR Code; nenhuma imagem é gravada ou enviada.</li>
+          <li><strong style="color:white">Foto da galeria:</strong> você escolhe uma foto pelo seletor de fotos do sistema. O App recebe só a foto escolhida, procura o QR Code nela no próprio aparelho e a descarta. O App não pede acesso à sua galeria.</li>
+          <li><strong style="color:white">Colar link:</strong> você cola o link do QR Code ou a chave de acesso impressa no cupom.</li>
+        </ul>
+        <p><strong style="color:white">Consulta à Sefaz:</strong> para obter o valor, a data, o nome da loja e a forma de pagamento, o App abre o link do próprio QR Code, que leva ao portal oficial da Secretaria da Fazenda (Sefaz) do estado onde a nota foi emitida. É a mesma consulta pública que qualquer pessoa faz ao apontar a câmera do celular para o cupom. O App só acessa endereços oficiais do governo (gov.br) e nenhum dado seu, como gastos ou renda, é enviado. Como em qualquer acesso a um site, o portal recebe o endereço de internet (IP) da sua conexão. A consulta só acontece quando o QR Code traz o link do portal; no cupom CF-e, ou quando você cola só a chave de acesso, nada é consultado.</p>
+        <p>Se o portal exigir uma verificação (como um captcha), o App mostra a própria página da Sefaz para você resolver. Essa tela não guarda cookies, cache nem histórico. A página e as verificações exibidas nela pertencem ao portal do governo e seguem as regras dele.</p>
+        <p>O App não guarda a página do portal: aproveita só o valor, a data, o nome da loja e a forma de pagamento, que vão para o formulário e só são gravados quando você toca em Salvar.</p>
+        <p>Você pode retirar a permissão da câmera a qualquer momento em <strong style="color:white">Ajustes → Control → Câmera</strong>.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">05</div>
+      <div class="section-title">Open Finance (recurso opcional)</div>
+      <div class="section-body">
+        <p>O Open Finance é opcional e só funciona se você o configurar. Ele permite que o App busque transações, saldos e faturas das suas contas bancárias para você revisar e lançar.</p>
+        <p><strong style="color:white">Como funciona:</strong></p>
+        <ul>
+          <li>A conexão com os bancos é feita por você, na sua própria conta no <strong style="color:white">Meu Pluggy</strong>, serviço da Pluggy Brasil Instituição de Pagamento Ltda., pelo sistema oficial de Open Finance do Banco Central. Você dá o consentimento para compartilhar os dados ao Meu Pluggy, e ele fica registrado lá. O App não participa dessa autorização.</li>
+          <li>No App, você informa as credenciais da sua aplicação no Pluggy (Client ID e Client Secret) e o identificador de cada conexão (itemId). Com elas, o App busca os dados <strong style="color:white">diretamente do Pluggy para o seu aparelho</strong>.</li>
+          <li>O App não tem servidor próprio para esse recurso. Suas credenciais e seus dados bancários não passam por nenhum servidor da Connect – Soluções em TI, e nós não temos acesso a eles.</li>
+          <li>O App envia ao Pluggy apenas o necessário para a busca: as credenciais e os identificadores das conexões e das contas. Nenhum gasto, entrada ou outro dado lançado no App é enviado. Como em qualquer acesso pela internet, o Pluggy recebe o endereço de internet (IP) da sua conexão.</li>
+        </ul>
+        <p><strong style="color:white">Onde os dados ficam:</strong></p>
+        <ul>
+          <li><strong style="color:white">Credenciais:</strong> ficam só no seu aparelho, no Keychain do iOS, o armazenamento seguro do sistema. Não entram no backup do iCloud nem no backup em arquivo e não são copiadas para outros aparelhos. Ao trocar de iPhone, é preciso informá-las de novo.</li>
+          <li><strong style="color:white">Transações e saldos trazidos do banco:</strong> ficam no armazenamento local do App, no seu aparelho. Os registros de revisão do Open Finance não entram no backup.</li>
+          <li><strong style="color:white">Lançamentos que você confirma:</strong> viram gastos e entradas comuns do App e seguem as mesmas regras de armazenamento e backup dos demais dados (seção 03).</li>
+        </ul>
+        <p><strong style="color:white">Mais de uma pessoa:</strong> você pode adicionar outras pessoas da casa para juntar o orçamento num aparelho só. Cada pessoa usa a própria conta no Meu Pluggy, com as próprias credenciais, e decide compartilhar os próprios dados. Adicione apenas pessoas que concordaram com isso.</p>
+        <p><strong style="color:white">Como desligar:</strong> em <strong style="color:white">Configurações → Open Finance → Desconectar e apagar credenciais</strong>, o App apaga do aparelho as credenciais, os bancos e a fila de revisão; os lançamentos já feitos continuam. Para revogar o compartilhamento com o Pluggy, use o próprio Meu Pluggy (meu.pluggy.ai) ou o app do seu banco. O tratamento de dados pelo Pluggy segue a política de privacidade da Pluggy.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">06</div>
+      <div class="section-title">Compras dentro do App (In-App Purchases)</div>
+      <div class="section-body">
+        <p>O App oferece compras opcionais para desbloqueio de funcionalidades premium. Todas as transações são processadas exclusivamente pela Apple, através da App Store.</p>
+        <p>Não temos acesso a dados de pagamento, número de cartão, ou qualquer informação financeira relacionada às compras. Para dúvidas sobre cobranças, consulte diretamente a Apple em <strong style="color:white">reportaproblem.apple.com</strong>.</p>
+        <p>O App armazena apenas o status de desbloqueio premium (se você comprou ou não), sem nenhum dado de transação, e a data em que termina a oferta de boas-vindas das primeiras 24 horas. Essa data também vai para o seu backup no iCloud, para que a oferta não recomece se o App for reinstalado.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">07</div>
+      <div class="section-title">Notificações</div>
+      <div class="section-body">
+        <p>O App pode solicitar permissão para enviar notificações locais. Os alertas são: vencimento de contas e faturas; aviso quando uma categoria com orçamento atinge 80% e 100% do limite mensal; e, com o Open Finance configurado, o lembrete de que o Client Secret vai vencer, 10 dias antes. Essas notificações são geradas e entregues localmente, sem envolvimento de servidores externos.</p>
+        <p>Você controla as notificações em dois lugares: dentro do próprio app (incluindo a antecedência do aviso de vencimento) e nas configurações do iPhone, em <strong style="color:white">Ajustes → Control → Notificações</strong>.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">08</div>
+      <div class="section-title">Compartilhamento com terceiros</div>
+      <div class="section-body">
+        <p>Não compartilhamos, vendemos, alugamos ou transferimos quaisquer dados dos usuários para terceiros, pois simplesmente não coletamos esses dados.</p>
+        <p>O App não integra SDKs de publicidade, ferramentas de rastreamento, ou plataformas de analytics de terceiros.</p>
+        <p><strong style="color:white">Pluggy (Open Finance):</strong> se você configurar o Open Finance (seção 05), o App se conecta ao Pluggy com as suas credenciais para buscar os dados que você autorizou no Meu Pluggy. Isso não é um compartilhamento feito por nós: os dados vão do Pluggy direto para o seu aparelho, e o App envia ao Pluggy apenas as credenciais e os identificadores necessários para a busca. O Pluggy trata os dados conforme a política de privacidade dele.</p>
+        <p>A consulta da nota fiscal (seção 04) não é um compartilhamento de dados: o App apenas abre, a seu pedido, o endereço público impresso no cupom.</p>
+        <p>Exportar um backup em arquivo (seção 03) também não é um compartilhamento com terceiros: o arquivo vai apenas para o destino que você escolher, e nada é enviado à Connect – Soluções em TI.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">09</div>
+      <div class="section-title">Exclusão dos dados</div>
+      <div class="section-body">
+        <p>Como todos os dados ficam no seu dispositivo, você tem controle total sobre eles:</p>
+        <ul>
+          <li><strong style="color:white">Apagar tudo pelo app:</strong> Em Configurações → Dados &amp; Backup dentro do Control, use "Apagar todos os dados" — remove os dados locais (inclusive o que o App aprendeu sobre as lojas das notas fiscais e as credenciais e a fila de revisão do Open Finance) e o backup no iCloud de uma vez. Se o backup do iCloud tiver sido feito por outro aparelho seu, ele é mantido.</li>
+          <li><strong style="color:white">Desligar só o Open Finance:</strong> em Configurações → Open Finance → Desconectar e apagar credenciais. Para revogar o compartilhamento no Pluggy, use o Meu Pluggy (meu.pluggy.ai) ou o app do seu banco.</li>
+          <li><strong style="color:white">Arquivos de backup exportados:</strong> ficam onde você os salvou ou enviou e não são apagados pelo App. Para excluí-los, apague-os nesses lugares.</li>
+          <li><strong style="color:white">Desinstalar o app:</strong> Todos os dados locais são removidos automaticamente pelo sistema. As credenciais do Open Finance ficam no Keychain, que o iOS pode manter depois da desinstalação: para apagá-las, use "Desconectar e apagar credenciais" antes de desinstalar.</li>
+          <li><strong style="color:white">Excluir somente o backup no iCloud:</strong> Acesse Ajustes → [seu nome] → iCloud → Salvos no iCloud → Ver tudo → Control → Excluir.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">10</div>
+      <div class="section-title">Menores de idade</div>
+      <div class="section-body">
+        <p>O App é classificado como livre para todas as idades na App Store (4+). Como não coletamos nenhum dado pessoal, não há tratamento de dados de menores de qualquer natureza.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">11</div>
+      <div class="section-title">Alterações nesta Política</div>
+      <div class="section-body">
+        <p>Podemos atualizar esta Política de Privacidade periodicamente. Quando houver alterações relevantes, atualizaremos a data de "última atualização" no topo do documento e, quando aplicável, notificaremos os usuários através do App.</p>
+        <p>O uso continuado do App após as alterações constitui aceitação da nova política.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="contact-box">
+      <div class="section-title">Fale conosco</div>
+      <div class="section-body" style="margin-bottom:20px;">
+        <p>Dúvidas sobre privacidade? Entre em contato:</p>
+      </div>
+      <div class="contact-item">
+        <div class="contact-label">Empresa</div>
+        <div class="contact-value">Connect – Soluções em TI</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-label">CNPJ</div>
+        <div class="contact-value">20.770.172/0001-51</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-label">E-mail</div>
+        <div class="contact-value"><a href="mailto:contato@connecti.com.br">contato@connecti.com.br</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-label">Site</div>
+        <div class="contact-value"><a href="https://connecti.com.br/control">connecti.com.br/control</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">Control<span>.</span></div>
+  <div class="footer-links">
+    <a href="/control/privacidade">Privacidade</a>
+    <a href="/control/termos">Termos de Uso</a>
+    <a href="/control/ajuda">Ajuda</a>
+  </div>
+  <div class="footer-note">© 2026 · Connect – Soluções em TI</div>
+</footer>
+
+</body>
+</html>
