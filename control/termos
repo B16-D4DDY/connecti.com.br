@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Termos de Uso do Control — Gastos, orçamento e cartões: planos, assinatura e cancelamento, restauração de compras, Open Finance, backup em arquivo e limitações do app.">
+<link rel="canonical" href="https://connecti.com.br/control/termos">
+<meta name="theme-color" content="#0F1E3C">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Control">
+<meta property="og:title" content="Termos de Uso — Control">
+<meta property="og:description" content="Termos de Uso do Control — Gastos, orçamento e cartões: planos, assinatura e cancelamento, restauração de compras, Open Finance, backup em arquivo e limitações do app.">
+<meta property="og:url" content="https://connecti.com.br/control/termos">
+<meta property="og:image" content="https://connecti.com.br/control/imagens/og-7030.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O Control aberto na tela Resumo, com o gasto de cada categoria">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Termos de Uso — Control">
+<meta name="twitter:description" content="Termos de Uso do Control — Gastos, orçamento e cartões: planos, assinatura e cancelamento, restauração de compras, Open Finance, backup em arquivo e limitações do app.">
+<meta name="twitter:image" content="https://connecti.com.br/control/imagens/og-7030.jpg">
+<title>Termos de Uso — Control</title>
+<link rel="icon" type="image/jpeg" href="imagens/logo-7030.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #0F1E3C; --blue: #1D4ED8; --bright: #3B82F6;
+    --gold: #F59E0B; --white: #FFFFFF; --gray: #94A3B8; --green: #10B981;
+  }
+  body { font-family: 'DM Sans', sans-serif; background: var(--navy); color: var(--white); overflow-x: hidden; }
+  nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 48px; position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    backdrop-filter: blur(20px); background: rgba(15,30,60,0.85);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.2rem; text-decoration: none; color: var(--white); }
+  .nav-logo span { color: var(--gold); }
+  .nav-back { color: rgba(255,255,255,0.5); font-size: 0.875rem; text-decoration: none; display: flex; align-items: center; gap: 6px; transition: color 0.2s; }
+  .nav-back:hover { color: white; }
+  .container { max-width: 760px; margin: 0 auto; padding: 120px 48px 80px; }
+  .doc-header { margin-bottom: 56px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .doc-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(59,130,246,0.12); border: 1px solid rgba(59,130,246,0.3); color: var(--bright); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 14px; border-radius: 100px; margin-bottom: 20px; }
+  .doc-title { font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; margin-bottom: 16px; }
+  .doc-meta { color: rgba(255,255,255,0.4); font-size: 0.875rem; }
+  .doc-body { display: flex; flex-direction: column; gap: 40px; }
+  .doc-section { }
+  .section-num { font-family: 'Syne', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bright); margin-bottom: 10px; }
+  .section-title { font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 700; margin-bottom: 14px; color: var(--white); }
+  .section-body { color: rgba(255,255,255,0.6); font-size: 0.95rem; line-height: 1.8; font-weight: 300; }
+  .section-body p { margin-bottom: 12px; }
+  .section-body p:last-child { margin-bottom: 0; }
+  .section-body ul { padding-left: 20px; margin: 12px 0; display: flex; flex-direction: column; gap: 8px; }
+  .section-body li { line-height: 1.7; }
+  .highlight-box { background: rgba(59,130,246,0.06); border: 1px solid rgba(59,130,246,0.2); border-radius: 14px; padding: 20px 24px; margin: 16px 0; display: flex; gap: 14px; align-items: flex-start; }
+  .highlight-icon { font-size: 1.3rem; flex-shrink: 0; margin-top: 2px; }
+  .highlight-text { color: rgba(255,255,255,0.7); font-size: 0.9rem; line-height: 1.7; }
+  .pricing-table { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; overflow: hidden; margin: 16px 0; }
+  .pricing-row { display: flex; align-items: center; padding: 16px 20px; border-bottom: 1px solid rgba(255,255,255,0.06); gap: 16px; }
+  .pricing-row:last-child { border-bottom: none; }
+  .pricing-name { flex: 1; font-size: 0.9rem; color: rgba(255,255,255,0.8); }
+  .pricing-price { font-family: 'Syne', sans-serif; font-weight: 700; color: var(--gold); font-size: 0.95rem; }
+  .pricing-type { font-size: 0.78rem; color: rgba(255,255,255,0.35); width: 110px; text-align: right; }
+  .contact-box { background: rgba(245,158,11,0.06); border: 1px solid rgba(245,158,11,0.2); border-radius: 16px; padding: 28px; }
+  .contact-box .section-title { color: var(--gold); margin-bottom: 16px; }
+  .contact-item { display: flex; gap: 10px; align-items: center; color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-bottom: 8px; }
+  .contact-item:last-child { margin-bottom: 0; }
+  .contact-label { color: rgba(255,255,255,0.35); font-size: 0.78rem; width: 80px; flex-shrink: 0; }
+  .contact-value a { color: var(--gold); text-decoration: none; }
+  .contact-value a:hover { text-decoration: underline; }
+  .divider { height: 1px; background: rgba(255,255,255,0.06); }
+  footer { border-top: 1px solid rgba(255,255,255,0.07); padding: 36px 48px; display: flex; justify-content: space-between; align-items: center; }
+  .footer-logo { font-family: 'Syne', sans-serif; font-weight: 800; }
+  .footer-logo span { color: var(--gold); }
+  .footer-links { display: flex; gap: 24px; }
+  .footer-links a { color: rgba(255,255,255,0.35); font-size: 0.78rem; text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: rgba(255,255,255,0.7); }
+  .footer-note { color: rgba(255,255,255,0.28); font-size: 0.78rem; }
+  @media (max-width: 768px) {
+    nav { padding: 18px 24px; }
+    .container { padding: 100px 24px 60px; }
+    .pricing-row { flex-wrap: wrap; }
+    .pricing-type { width: auto; text-align: left; }
+    footer { flex-direction: column; gap: 16px; text-align: center; padding: 28px 24px; }
+    .footer-links { flex-wrap: wrap; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/control/" class="nav-logo">Control<span>.</span></a>
+  <a href="/control/" class="nav-back">← Voltar ao site</a>
+</nav>
+
+<div class="container">
+  <div class="doc-header">
+    <div class="doc-badge">📋 Documento legal</div>
+    <h1 class="doc-title">Termos<br>de Uso</h1>
+    <p class="doc-meta">Última atualização: dezembro de 2026 · Versão 1.0</p>
+  </div>
+
+  <div class="doc-body">
+
+    <div class="highlight-box">
+      <div class="highlight-icon">📱</div>
+      <div class="highlight-text"><strong style="color:white">Ao baixar ou usar o Control, você concorda com estes Termos de Uso.</strong> Leia com atenção. Se não concordar, não utilize o aplicativo.</div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-num">01</div>
+      <div class="section-title">Aceitação dos Termos</div>
+      <div class="section-body">
+        <p>Estes Termos de Uso regulam o relacionamento entre você ("Usuário") e a Connect – Soluções em TI (CNPJ 20.770.172/0001-51, "Desenvolvedora") em relação ao uso do aplicativo Control — Gastos, orçamento e cartões ("App").</p>
+        <p>O uso do App implica na aceitação integral destes Termos. A Desenvolvedora reserva o direito de atualizá-los a qualquer momento, sendo sua responsabilidade verificar periodicamente eventuais alterações.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">02</div>
+      <div class="section-title">Descrição do App</div>
+      <div class="section-body">
+        <p>O Control é um aplicativo de controle financeiro pessoal para iPhone. Ele organiza os gastos em categorias definidas pelo Usuário, cada uma com um orçamento mensal opcional, e mostra quanto foi gasto e quanto resta em cada uma.</p>
+        <p>O App é oferecido em dois modelos:</p>
+        <ul>
+          <li><strong style="color:white">Gratuito:</strong> categorias padrão com orçamento mensal, 1 cartão de crédito em uso por vez, 3 meses de histórico e recursos essenciais de controle — sem custo</li>
+          <li><strong style="color:white">Premium:</strong> acesso completo — incluindo Open Finance, histórico sem limite, cartões ilimitados, metas, gastos recorrentes, alertas de vencimento, categorias personalizadas, cartão emprestado e leitura de nota fiscal — mediante pagamento único ou assinatura mensal</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">03</div>
+      <div class="section-title">Planos e Preços</div>
+      <div class="section-body">
+        <p>O desbloqueio premium está disponível nas seguintes modalidades:</p>
+        <div class="pricing-table">
+          <div class="pricing-row">
+            <div class="pricing-name">🔥 Acesso Vitalício — Oferta de Boas-vindas</div>
+            <div class="pricing-price">R$ 19,90</div>
+            <div class="pricing-type">Pagamento único</div>
+          </div>
+          <div class="pricing-row">
+            <div class="pricing-name">✨ Acesso Vitalício</div>
+            <div class="pricing-price">R$ 39,90</div>
+            <div class="pricing-type">Pagamento único</div>
+          </div>
+          <div class="pricing-row">
+            <div class="pricing-name">Mensal Premium</div>
+            <div class="pricing-price">R$ 9,90/mês</div>
+            <div class="pricing-type">Renovação mensal</div>
+          </div>
+        </div>
+        <p>A oferta de boas-vindas de R$ 19,90 é válida nas primeiras 24 horas após a primeira abertura do app, individual por usuário. Todos os pagamentos são processados pela Apple, através da App Store. Os preços podem ser alterados mediante aviso prévio.</p>
+        <p>Cada compra fica vinculada ao Apple ID em que foi feita.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">04</div>
+      <div class="section-title">Assinatura e Cancelamento</div>
+      <div class="section-body">
+        <p>A assinatura mensal é renovada automaticamente todo mês, a menos que seja cancelada pelo menos 24 horas antes do término do período vigente.</p>
+        <p>Para cancelar a assinatura, acesse <strong style="color:white">Ajustes → [seu nome] → Assinaturas</strong> e selecione <strong style="color:white">Control → Cancelar Assinatura</strong>. Também dá para chegar lá pelo App, em Configurações → Plano.</p>
+        <p>O cancelamento não gera reembolso pelo período já pago. O acesso premium permanece ativo até o fim do período vigente.</p>
+        <p>Quando o acesso premium termina, nada é apagado: gastos recorrentes, metas, alertas, categorias criadas e compras marcadas como de outra pessoa continuam como estão. O Open Finance deixa de buscar dados do banco (seção 07). Se houver mais de um cartão em uso, o App pede que você escolha qual manter; os demais são desativados, com todo o histórico preservado, e podem ser reativados depois.</p>
+        <p>Para solicitações de reembolso, acesse <strong style="color:white">reportaproblem.apple.com</strong>.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">05</div>
+      <div class="section-title">Restauração de Compras</div>
+      <div class="section-body">
+        <p>Se você reinstalar o App ou trocar de aparelho, poderá restaurar suas compras anteriores gratuitamente através do botão <strong style="color:white">"Restaurar compra"</strong> disponível na tela de planos do App, utilizando o mesmo Apple ID da compra original.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">06</div>
+      <div class="section-title">Limitações do App</div>
+      <div class="section-body">
+        <p>O App é uma ferramenta de organização financeira pessoal. É importante entender suas limitações:</p>
+        <ul>
+          <li>O App <strong style="color:white">não é</strong> um serviço de consultoria financeira ou de investimentos</li>
+          <li>O App <strong style="color:white">não movimenta dinheiro</strong>: não faz pagamentos, transferências nem investimentos. O Open Finance opcional (seção 07) apenas lê dados das suas contas, pelo Pluggy, para você revisar</li>
+          <li>As informações exibidas dependem exclusivamente dos dados inseridos ou confirmados pelo Usuário</li>
+          <li>A <strong style="color:white">leitura de nota fiscal</strong> consulta o portal público da Sefaz do estado emissor da nota. A Desenvolvedora não controla esse portal e não garante que ele esteja disponível nem que toda nota possa ser lida. Os dados preenchidos a partir da nota devem ser conferidos pelo Usuário antes de salvar</li>
+          <li>O <strong style="color:white">backup em arquivo</strong> não tem senha. Guardar o arquivo e decidir com quem compartilhá-lo é responsabilidade do Usuário. Importar um backup substitui todos os dados do aparelho pelos do arquivo</li>
+          <li>O recurso <strong style="color:white">cartão emprestado</strong> apenas organiza as compras que outra pessoa fez no cartão do Usuário: o App não cobra essa pessoa nem movimenta dinheiro. O nome informado fica só no aparelho e no backup do Usuário, e enviar a lista de compras a ela é uma escolha do Usuário</li>
+          <li>A Desenvolvedora não se responsabiliza por decisões financeiras tomadas com base no App</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">07</div>
+      <div class="section-title">Open Finance</div>
+      <div class="section-body">
+        <ul>
+          <li><strong style="color:white">Recurso premium e opcional.</strong> O Open Finance faz parte do acesso premium. Se o premium terminar, o App deixa de buscar dados do banco. O que já estava guardado no aparelho é mantido e volta a funcionar se o premium for retomado.</li>
+          <li><strong style="color:white">Serviço de terceiro.</strong> A conexão com os bancos depende do Meu Pluggy e do Pluggy, serviços da Pluggy Brasil Instituição de Pagamento Ltda., com termos e política de privacidade próprios. Para usar o recurso, o Usuário precisa ter conta no Meu Pluggy e no Dashboard do Pluggy e seguir as regras deles, inclusive o limite do plano gratuito (até 5 conexões por pessoa, para uso pessoal). A Desenvolvedora não controla a disponibilidade, os prazos de atualização (em geral, uma vez por dia) nem as mudanças desses serviços.</li>
+          <li><strong style="color:white">Credenciais do Usuário, responsabilidade do Usuário.</strong> As credenciais são do Usuário e ficam só no aparelho. Não compartilhe o Client Secret. Cada Client Secret vale 180 dias, e gerar um novo e informá-lo no App cabe ao Usuário. O App avisa antes do vencimento.</li>
+          <li><strong style="color:white">Nada é lançado sem o Usuário.</strong> As transações chegam para revisão e só entram no orçamento quando o Usuário confere e salva. Regras automáticas ignoram alguns itens, como pagamento de fatura e transferências entre as próprias contas. Qualquer item ignorado pode voltar para revisão.</li>
+          <li><strong style="color:white">Conferência.</strong> Os dados vêm dos bancos como eles enviam. Valores, datas, descrições e parcelas podem conter diferenças. Confira antes de salvar. Saldos e faturas mostrados pelo App são só para consulta e não substituem o extrato oficial do banco.</li>
+          <li><strong style="color:white">Outras pessoas.</strong> Ao adicionar outra pessoa, o Usuário declara que ela usa a própria conta no Meu Pluggy, com as próprias credenciais, e concordou em compartilhar os dados dela no aparelho do Usuário.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">08</div>
+      <div class="section-title">Licença de Uso</div>
+      <div class="section-body">
+        <p>A Desenvolvedora concede ao Usuário uma licença pessoal, intransferível, não exclusiva e revogável para uso do App em dispositivos de sua propriedade, conforme permitido pelos Termos de Serviço da App Store.</p>
+        <p>É vedado ao Usuário:</p>
+        <ul>
+          <li>Copiar, modificar, distribuir ou criar obras derivadas do App</li>
+          <li>Realizar engenharia reversa ou tentar extrair o código-fonte</li>
+          <li>Usar o App para fins comerciais sem autorização expressa</li>
+          <li>Tentar contornar mecanismos de licenciamento ou pagamento</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">09</div>
+      <div class="section-title">Disponibilidade e Atualizações</div>
+      <div class="section-body">
+        <p>A Desenvolvedora se reserva o direito de modificar, suspender ou encerrar o App a qualquer momento, sem obrigação de aviso prévio, especialmente para manutenção, segurança ou atualizações.</p>
+        <p>Atualizações do App podem ser disponibilizadas periodicamente e podem alterar ou remover funcionalidades. O uso continuado após uma atualização implica aceitação das mudanças.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">10</div>
+      <div class="section-title">Isenção de Garantias</div>
+      <div class="section-body">
+        <p>O App é fornecido "no estado em que se encontra", sem garantias expressas ou implícitas de qualquer tipo, incluindo adequação para uma finalidade específica ou ausência de erros.</p>
+        <p>A Desenvolvedora não garante que o App funcionará de forma ininterrupta ou sem falhas, embora se comprometa a manter a qualidade e corrigir problemas identificados.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="doc-section">
+      <div class="section-num">11</div>
+      <div class="section-title">Lei Aplicável e Foro</div>
+      <div class="section-body">
+        <p>Estes Termos são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro da Comarca de São Paulo/SP para dirimir eventuais conflitos decorrentes deste instrumento, com renúncia a qualquer outro, por mais privilegiado que seja.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="contact-box">
+      <div class="section-title">Fale conosco</div>
+      <div class="section-body" style="margin-bottom:20px;">
+        <p>Dúvidas sobre estes Termos? Entre em contato:</p>
+      </div>
+      <div class="contact-item">
+        <div class="contact-label">Empresa</div>
+        <div class="contact-value">Connect – Soluções em TI</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-label">CNPJ</div>
+        <div class="contact-value">20.770.172/0001-51</div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-label">E-mail</div>
+        <div class="contact-value"><a href="mailto:suporte@connecti.com.br">suporte@connecti.com.br</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-label">Site</div>
+        <div class="contact-value"><a href="https://connecti.com.br/control">connecti.com.br/control</a></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">Control<span>.</span></div>
+  <div class="footer-links">
+    <a href="/control/privacidade">Privacidade</a>
+    <a href="/control/ajuda">Ajuda</a>
+  </div>
+  <div class="footer-note">© 2026 · Connect – Soluções em TI</div>
+</footer>
+
+</body>
+</html>
