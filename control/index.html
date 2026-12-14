@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="App de controle financeiro para iPhone: crie suas categorias, dê um orçamento a cada uma e veja para onde vai o seu dinheiro. Sem cadastro, seus dados ficam no seu iPhone.">
+<meta name="description" content="App de controle financeiro para iPhone e Android: crie suas categorias, dê um orçamento a cada uma e veja para onde vai o seu dinheiro. Sem cadastro, seus dados ficam no seu celular.">
 <link rel="canonical" href="https://connecti.com.br/control/">
 <meta name="theme-color" content="#0F1E3C">
 <meta name="apple-itunes-app" content="app-id=6843895254">
@@ -11,27 +11,31 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Control">
 <meta property="og:title" content="Control — Gastos, orçamento e cartões">
-<meta property="og:description" content="App de controle financeiro para iPhone: crie suas categorias, dê um orçamento a cada uma e veja para onde vai o seu dinheiro. Sem cadastro, seus dados ficam no seu iPhone.">
+<meta property="og:description" content="App de controle financeiro para iPhone e Android: crie suas categorias, dê um orçamento a cada uma e veja para onde vai o seu dinheiro. Sem cadastro, seus dados ficam no seu celular.">
 <meta property="og:url" content="https://connecti.com.br/control/">
-<meta property="og:image" content="https://connecti.com.br/imagens/og-control.jpg?v=2">
+<meta property="og:image" content="https://connecti.com.br/imagens/og-control.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="O Control aberto na tela Resumo, com o gasto de cada categoria">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Control — Gastos, orçamento e cartões">
-<meta name="twitter:description" content="App de controle financeiro para iPhone: crie suas categorias, dê um orçamento a cada uma e veja para onde vai o seu dinheiro. Sem cadastro, seus dados ficam no seu iPhone.">
-<meta name="twitter:image" content="https://connecti.com.br/imagens/og-control.jpg?v=2">
+<meta name="twitter:description" content="App de controle financeiro para iPhone e Android: crie suas categorias, dê um orçamento a cada uma e veja para onde vai o seu dinheiro. Sem cadastro, seus dados ficam no seu celular.">
+<meta name="twitter:image" content="https://connecti.com.br/imagens/og-control.jpg?v=3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "Control — Gastos, orçamento e cartões",
   "alternateName": "Control",
-  "description": "App de controle financeiro para iPhone: crie suas categorias, dê um orçamento a cada uma e veja para onde vai o seu dinheiro. Sem cadastro, seus dados ficam no seu iPhone.",
+  "description": "App de controle financeiro para iPhone e Android: crie suas categorias, dê um orçamento a cada uma e veja para onde vai o seu dinheiro. Sem cadastro, seus dados ficam no seu celular.",
   "url": "https://connecti.com.br/control/",
   "installUrl": "https://apps.apple.com/br/app/id6843895254",
-  "image": "https://connecti.com.br/imagens/og-control.jpg?v=2",
-  "operatingSystem": "iOS",
+  "sameAs": [
+    "https://apps.apple.com/br/app/id6843895254",
+    "https://play.google.com/store/apps/details?id=cnnct.ti.control"
+  ],
+  "image": "https://connecti.com.br/imagens/og-control.jpg?v=3",
+  "operatingSystem": "iOS 26, Android 8.0",
   "applicationCategory": "FinanceApplication",
   "inLanguage": "pt-BR",
   "offers": {
@@ -124,6 +128,11 @@
     box-shadow: 0 8px 32px rgba(245,158,11,0.35);
   }
   .btn-cta-appstore:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(245,158,11,0.5); }
+  /* Google Play: mesmo formato do botão da App Store, em branco. */
+  .btn-play { background: #fff; box-shadow: none; }
+  .btn-play:hover { box-shadow: 0 12px 32px rgba(255,255,255,0.25); }
+  .btn-cta-appstore.btn-play { box-shadow: 0 8px 32px rgba(255,255,255,0.12); }
+  .btn-cta-appstore.btn-play:hover { box-shadow: 0 12px 40px rgba(255,255,255,0.25); }
   .cta-buttons { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; margin-bottom: 16px; }
   .btn-ghost { color: rgba(255,255,255,0.5); font-size: 0.9rem; text-decoration: none; transition: color 0.2s; }
   .btn-ghost:hover { color: white; }
@@ -312,12 +321,15 @@
 <section>
   <div class="hero">
     <div>
-      <div class="hero-eyebrow">✅ Na App Store · iPhone</div>
+      <div class="hero-eyebrow">✅ iPhone e Android</div>
       <h1>Seu dinheiro,<br><span class="rule">do seu jeito,<br>sob controle.</span></h1>
       <p class="hero-desc">Crie suas categorias, dê um limite a cada uma e veja para onde vai cada real.<br>Cartões, faturas e parcelas organizados no dia a dia — sem cadastro.</p>
       <div class="hero-actions">
         <a href="https://apps.apple.com/br/app/id6843895254" target="_blank" rel="noopener" class="btn-appstore">
-          🍎 Baixar grátis na App Store
+          🍎 App Store
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=cnnct.ti.control" target="_blank" rel="noopener" class="btn-appstore btn-play">
+          ▶ Google Play
         </a>
         <a href="#como-funciona" class="btn-ghost">Como funciona ↓</a>
       </div>
@@ -434,7 +446,7 @@
     <div class="darkmode-text">
       <div class="section-label">Modo escuro</div>
       <h2>Bonito de dia.<br>Perfeito à noite.</h2>
-      <p>Por padrão o app acompanha o modo do seu iPhone. Prefere sempre claro ou sempre escuro? Escolha em Configurações → Preferências — independente do sistema.</p>
+      <p>Por padrão o app acompanha o modo do seu celular. Prefere sempre claro ou sempre escuro? Escolha em Configurações → Preferências — independente do sistema.</p>
       <div class="dark-badge">🌙 Claro, escuro ou automático</div>
     </div>
   </div>
@@ -480,7 +492,7 @@
     <h2>Pensado para o dia a dia</h2>
   </div>
   <div class="features-grid reveal">
-    <div class="feat-card feat-wide"><div class="feat-icon fi-blue">🏦</div><div class="feat-title">Open Finance</div><div class="feat-desc">Gastos, compras no cartão e entradas chegam do seu banco prontos para revisar. Nada entra sozinho: você confere e lança com um toque, e o app ignora pagamento de fatura e transferências entre suas contas. Usa a sua própria conta no Meu Pluggy, e os dados vão direto para o seu iPhone, sem passar por servidor nosso.</div></div>
+    <div class="feat-card feat-wide"><div class="feat-icon fi-blue">🏦</div><div class="feat-title">Open Finance</div><div class="feat-desc">Gastos, compras no cartão e entradas chegam do seu banco prontos para revisar. Nada entra sozinho: você confere e lança com um toque, e o app ignora pagamento de fatura e transferências entre suas contas. Usa a sua própria conta no Meu Pluggy, e os dados vão direto para o seu celular, sem passar por servidor nosso.</div></div>
     <div class="feat-card"><div class="feat-icon fi-green">📊</div><div class="feat-title">Para onde está indo</div><div class="feat-desc">O Resumo mostra o gasto do mês por categoria, do maior para o menor. Toque numa categoria e veja todos os gastos dela.</div></div>
     <div class="feat-card"><div class="feat-icon fi-green">🧾</div><div class="feat-title">Leitura de nota fiscal</div><div class="feat-desc">Aponte a câmera para o QR Code do cupom: valor, data e loja já preenchidos. O app lembra a categoria de cada loja, avisa se a nota já foi lançada e já marca como pago se foi no débito, dinheiro ou Pix.</div></div>
     <div class="feat-card"><div class="feat-icon fi-blue">💳</div><div class="feat-title">Múltiplos cartões</div><div class="feat-desc">Gerencie todos os seus cartões, faturas organizadas com alerta de vencimento. Trocou de cartão? Desative o antigo sem perder o histórico.</div></div>
@@ -490,9 +502,9 @@
     <div class="feat-card"><div class="feat-icon fi-orange">🔔</div><div class="feat-title">Alertas inteligentes</div><div class="feat-desc">Aviso antes do vencimento de contas e faturas — e um toque quando uma categoria chega a 80% do orçamento, antes de estourar.</div></div>
     <div class="feat-card"><div class="feat-icon fi-green">🎯</div><div class="feat-title">Metas com prazo</div><div class="feat-desc">Defina o valor e o prazo. O app calcula o aporte mensal e lança na categoria que você escolher, até você chegar lá. Guardou mais ou menos num mês? Os próximos se ajustam.</div></div>
     <div class="feat-card"><div class="feat-icon fi-green">✅</div><div class="feat-title">Baixa de pagamento</div><div class="feat-desc">Pagou no débito, em dinheiro ou no Pix? Marque já no lançamento, ou depois, direto na lista. Pague a fatura inteira do cartão com um toque.</div></div>
-    <div class="feat-card"><div class="feat-icon fi-purple">📱</div><div class="feat-title">Widget na tela de início</div><div class="feat-desc">Saldo e orçamentos direto na tela de início do iPhone — em 3 tamanhos. Sem precisar abrir o app.</div></div>
+    <div class="feat-card"><div class="feat-icon fi-purple">📱</div><div class="feat-title">Widget na tela de início</div><div class="feat-desc">Saldo e orçamentos direto na tela de início do iPhone — em 3 tamanhos. Sem precisar abrir o app. Disponível no iPhone.</div></div>
     <div class="feat-card"><div class="feat-icon fi-blue">📋</div><div class="feat-title">Organização de gastos</div><div class="feat-desc">Busque pela descrição, filtre por categoria e ordene por data da compra, vencimento ou valor. Agrupe por cartão e veja etiquetas como "Vence hoje" e "Atrasada há 3 dias".</div></div>
-    <div class="feat-card"><div class="feat-icon fi-purple">🔒</div><div class="feat-title">100% privado</div><div class="feat-desc">Seus dados são seus. Nenhuma conta, nenhum cadastro, nenhum servidor nosso. Apague tudo dentro do próprio app, inclusive o backup no iCloud.</div></div>
+    <div class="feat-card"><div class="feat-icon fi-purple">🔒</div><div class="feat-title">100% privado</div><div class="feat-desc">Seus dados são seus. Nenhuma conta, nenhum cadastro, nenhum servidor nosso. Apague tudo dentro do próprio app, a qualquer momento.</div></div>
   </div>
 </section>
 
@@ -514,8 +526,8 @@
           <li>1 cartão em uso por vez, com compras parceladas</li>
           <li>3 meses de histórico</li>
           <li>Aviso quando uma categoria chega a 80% e a 100%</li>
-          <li>Baixa de pagamento, busca e widget</li>
-          <li>Backup automático no iCloud e modo escuro</li>
+          <li>Baixa de pagamento, busca e widget (iPhone)</li>
+          <li>Backup automático (iCloud ou conta Google) e modo escuro</li>
         </ul>
       </div>
       <div class="plan-card premium">
@@ -534,22 +546,25 @@
         </ul>
       </div>
     </div>
-    <p class="plans-note">Premium por pagamento único (vitalício) ou assinatura mensal, pela App Store. Nas primeiras 24h após abrir o app pela primeira vez, o vitalício sai pela metade do preço. Valores nos <a href="/control/termos/">Termos de Uso</a>.</p>
+    <p class="plans-note">Premium por pagamento único (vitalício) ou assinatura mensal, pela App Store ou pelo Google Play. Nas primeiras 24h após abrir o app pela primeira vez, o vitalício sai pela metade do preço. Valores nos <a href="/control/termos/">Termos de Uso</a>.</p>
   </div>
 </section>
 
 <!-- CTA -->
 <section class="cta" id="contato">
   <div class="reveal">
-    <div class="cta-pill">✅ Disponível na App Store</div>
+    <div class="cta-pill">✅ Disponível para iPhone e Android</div>
     <h2>Pronto para ter<br>o controle?</h2>
     <p class="cta-desc">Grátis para baixar e começar em menos de 2 minutos. <br>Sem cadastro, sem conta, sem complicação.</p>
     <div class="cta-buttons">
       <a href="https://apps.apple.com/br/app/id6843895254" target="_blank" rel="noopener" class="btn-cta-appstore">
-        🍎 Baixar grátis na App Store
+        🍎 Baixar na App Store
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=cnnct.ti.control" target="_blank" rel="noopener" class="btn-cta-appstore btn-play">
+        ▶ Baixar no Google Play
       </a>
     </div>
-    <div class="cta-note">iPhone com iOS 26 ou superior · Grátis com compras opcionais</div>
+    <div class="cta-note">iPhone com iOS 26 ou superior · Android 8.0 ou superior · Grátis com compras opcionais</div>
   </div>
 </section>
 
