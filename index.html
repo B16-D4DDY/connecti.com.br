@@ -6,9 +6,6 @@
   <title>Consultoria de TI em Cotia-SP | Connect Soluções em TI</title>
   <meta name="description" content="Consultoria de TI em Cotia-SP: suporte técnico, redes, sistemas e sites para pequenas empresas e residências. Atendimento com André Matos.">
 
-  <!-- Marca que o JavaScript está ativo (se falhar, as seções continuam visíveis) -->
-  <script>document.documentElement.classList.add('js');</script>
-
   <!-- Dados estruturados: ajudam o Google a mostrar a empresa em buscas locais -->
   <script type="application/ld+json">
   {
@@ -45,19 +42,17 @@
       --bg2: #0f1218;
       --bg3: #151a22;
       --surface: #1a2030;
-      --surface2: #1f2638;
       --accent: #00c8a0;
-      --accent2: #0087ff;
       --text: #e8edf5;
-      --text2: #8a95a8;
-      --text3: #5a6478;
-      --border: rgba(255,255,255,0.07);
-      --border2: rgba(0,200,160,0.25);
-      --radius: 12px;
+      --text2: #aab4c5;
+      --text3: #8f9aad;
+      --border: rgba(255,255,255,0.09);
+      --border2: rgba(0,200,160,0.35);
+      --radius: 10px;
       --radius-lg: 20px;
     }
 
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 40px; }
 
     body {
       font-family: 'DM Sans', sans-serif;
@@ -66,6 +61,25 @@
       line-height: 1.6;
       overflow-x: hidden;
     }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    h1, h2, h3 { font-family: 'Syne', sans-serif; line-height: 1.15; text-wrap: balance; }
+
+    h2 {
+      font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+
+    section { padding: 6rem 2rem; }
+    .container { max-width: 1040px; margin: 0 auto; }
+    .section-header { max-width: 600px; margin-bottom: 3rem; }
+    .section-header p { color: var(--text2); }
+
+    .ic { width: 22px; height: 22px; flex-shrink: 0; color: var(--accent); }
 
     /* ── NAV ── */
     nav {
@@ -78,110 +92,80 @@
       align-items: center;
       justify-content: space-between;
       background: rgba(10,12,15,0.85);
+      -webkit-backdrop-filter: blur(16px);
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
-      transition: background 0.3s;
     }
 
     .nav-logo {
       font-family: 'Syne', sans-serif;
       font-weight: 800;
       font-size: 1.1rem;
-      color: var(--text);
       text-decoration: none;
       display: flex;
-      align-items: center;
       gap: 10px;
     }
+    .nav-logo span { color: var(--accent); }
 
-    .nav-logo span {
-      color: var(--accent);
-    }
-
-    .nav-links {
-      display: flex;
-      list-style: none;
-      gap: 0.25rem;
-      align-items: center;
-    }
+    .nav-links { display: flex; list-style: none; gap: 0.25rem; align-items: center; }
 
     .nav-links a {
-      font-size: 0.85rem;
-      font-weight: 400;
+      font-size: 0.875rem;
       color: var(--text2);
       text-decoration: none;
-      padding: 6px 14px;
+      padding: 7px 14px;
       border-radius: 8px;
       transition: color 0.2s, background 0.2s;
     }
-
-    .nav-links a:hover {
-      color: var(--text);
-      background: var(--surface);
-    }
-
+    .nav-links a:hover { color: var(--text); background: var(--surface); }
     .nav-links a.active { color: var(--accent); }
-
-    .nav-cta {
-      font-size: 0.85rem;
-      font-weight: 500;
-      color: #0a0c0f !important;
-      background: var(--accent) !important;
-      padding: 7px 18px !important;
-      border-radius: 8px !important;
-    }
-
-    .nav-cta:hover { opacity: 0.9; background: var(--accent) !important; }
+    .nav-links a.nav-cta { font-weight: 500; color: var(--bg); background: var(--accent); }
+    .nav-links a.nav-cta:hover { opacity: 0.9; }
 
     .hamburger {
       display: none;
       flex-direction: column;
       gap: 5px;
       cursor: pointer;
-      padding: 8px;
+      padding: 12px 8px;
       background: none;
       border: none;
     }
-
-    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .hamburger.open span:nth-child(2) { opacity: 0; }
-    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
     .hamburger span {
       display: block;
       width: 22px;
       height: 2px;
       background: var(--text2);
       border-radius: 2px;
-      transition: all 0.3s;
+      transition: transform 0.3s, opacity 0.3s;
     }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-    /* ── SECTIONS ── */
-    section { padding: 6rem 2rem; }
-    .container { max-width: 1040px; margin: 0 auto; }
-
-    .section-tag {
-      display: inline-block;
-      font-size: 0.7rem;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: rgba(0,200,160,0.1);
-      border: 1px solid rgba(0,200,160,0.2);
-      padding: 4px 12px;
-      border-radius: 100px;
-      margin-bottom: 1.25rem;
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 64px 0 0 0;
+      background: rgba(10,12,15,0.97);
+      z-index: 99;
+      padding: 2rem;
+      flex-direction: column;
+      gap: 0.5rem;
     }
-
-    h1, h2, h3 {
-      font-family: 'Syne', sans-serif;
-      line-height: 1.15;
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-size: 1.1rem;
+      color: var(--text2);
+      text-decoration: none;
+      padding: 12px 16px;
+      border-radius: 10px;
     }
+    .mobile-menu a:hover { background: var(--surface); color: var(--text); }
 
-    /* ── HERO ── */
+    /* ── INÍCIO ── */
     #hero {
-      min-height: 100vh;
+      min-height: min(100vh, 860px);
       display: flex;
       align-items: center;
       padding-top: 64px;
@@ -196,157 +180,88 @@
         linear-gradient(rgba(0,200,160,0.04) 1px, transparent 1px),
         linear-gradient(90deg, rgba(0,200,160,0.04) 1px, transparent 1px);
       background-size: 60px 60px;
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, black 40%, transparent 100%);
       mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, black 40%, transparent 100%);
-    }
-
-    .hero-glow {
-      position: absolute;
-      width: 600px;
-      height: 600px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(0,200,160,0.08) 0%, transparent 70%);
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      pointer-events: none;
     }
 
     .hero-content {
       position: relative;
       max-width: 1040px;
+      width: 100%;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1.25fr 1fr;
       gap: 4rem;
       align-items: center;
-      width: 100%;
     }
 
-    .hero-eyebrow {
-      font-size: 0.75rem;
-      font-weight: 500;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1.25rem;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .hero-eyebrow::before {
-      content: '';
-      display: block;
-      width: 28px;
-      height: 1px;
-      background: var(--accent);
-    }
+    .hero-local { color: var(--accent); font-weight: 500; margin-bottom: 1rem; }
 
     h1 {
-      font-size: clamp(2.4rem, 5vw, 3.4rem);
+      font-size: clamp(2.5rem, 5vw, 3.75rem);
       font-weight: 800;
-      color: var(--text);
-      margin-bottom: 1.5rem;
+      line-height: 1.08;
       letter-spacing: -0.02em;
-    }
-
-    h1 em {
-      font-style: normal;
-      color: var(--accent);
-    }
-
-    .h1-sub {
-      display: block;
-      font-size: 0.42em;
-      font-weight: 400;
-      color: var(--text2);
-      letter-spacing: 0;
-      margin-top: 0.5rem;
+      margin-bottom: 1.5rem;
     }
 
     .hero-desc {
-      font-size: 1.05rem;
+      font-size: 1.1rem;
       color: var(--text2);
-      line-height: 1.75;
-      margin-bottom: 2.5rem;
-      font-weight: 300;
+      line-height: 1.7;
+      max-width: 32rem;
+      margin-bottom: 2.25rem;
     }
 
-    .hero-actions {
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
 
-    .btn-primary {
+    .btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: var(--accent);
-      color: #0a0c0f;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 0.9rem;
+      gap: 10px;
       font-weight: 500;
-      padding: 12px 24px;
-      border-radius: 10px;
+      padding: 13px 24px;
+      border-radius: var(--radius);
+      border: 1px solid transparent;
       text-decoration: none;
-      transition: opacity 0.2s, transform 0.15s;
+      transition: opacity 0.2s, border-color 0.2s;
     }
-
-    .btn-primary:hover { opacity: 0.88; transform: translateY(-1px); }
-
-    .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: transparent;
-      color: var(--text2);
-      font-family: 'DM Sans', sans-serif;
-      font-size: 0.9rem;
-      font-weight: 400;
-      padding: 12px 24px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      text-decoration: none;
-      transition: color 0.2s, border-color 0.2s, transform 0.15s;
-    }
-
-    .btn-secondary:hover {
-      color: var(--text);
-      border-color: var(--text3);
-      transform: translateY(-1px);
-    }
+    .btn-primary { background: var(--accent); color: var(--bg); }
+    .btn-primary:hover { opacity: 0.88; }
+    .btn-primary .ic { color: inherit; width: 20px; height: 20px; }
+    .btn-secondary { border-color: rgba(255,255,255,0.2); }
+    .btn-secondary:hover { border-color: var(--text3); }
 
     .hero-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
       padding: 2rem;
-      position: relative;
     }
 
+    .status-dot { display: flex; align-items: center; gap: 9px; font-size: 0.875rem; color: var(--accent); margin-bottom: 1.5rem; }
+    .status-dot::before {
+      content: '';
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 3px rgba(0,200,160,0.2);
+    }
+
+    .hero-id { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.25rem; }
+
     .hero-avatar {
-      width: 88px;
-      height: 88px;
+      width: 96px; height: 96px;
       border-radius: 50%;
       overflow: hidden;
       border: 2px solid var(--accent);
-      margin-bottom: 1.25rem;
-      background: var(--surface2);
+      background: var(--bg3);
+      flex-shrink: 0;
     }
-
-    .hero-avatar img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      display: block;
-    }
-
+    .hero-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
     /* iniciais: aparecem só se a foto não carregar */
     .hero-avatar .avatar-fallback {
-      width: 100%;
-      height: 100%;
+      width: 100%; height: 100%;
       display: none;
       align-items: center;
       justify-content: center;
@@ -355,494 +270,127 @@
       font-size: 1.6rem;
       color: var(--accent);
     }
-
     .hero-avatar.no-photo img { display: none; }
     .hero-avatar.no-photo .avatar-fallback { display: flex; }
 
-    .hero-card h3 {
-      font-size: 1.3rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 4px;
-    }
+    .hero-card h2 { font-size: 1.3rem; margin-bottom: 4px; letter-spacing: 0; }
+    .hero-card .role { color: var(--text2); }
+    .hero-bio { font-size: 0.95rem; color: var(--text2); }
 
-    .hero-card .role {
-      font-size: 0.8rem;
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1.25rem;
-    }
-
-    .hero-stats {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-top: 1.5rem;
-    }
-
-    .hero-stat {
-      background: var(--bg3);
-      border-radius: 10px;
-      padding: 12px 14px;
-    }
-
-    .hero-stat .num {
-      font-family: 'Syne', sans-serif;
-      font-size: 1.4rem;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .hero-stat .lbl {
-      font-size: 0.75rem;
-      color: var(--text3);
-      margin-top: 2px;
-    }
-
-    .status-dot {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.8rem;
-      color: var(--accent);
-      margin-bottom: 1.25rem;
-    }
-
-    .status-dot::before {
-      content: '';
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 0 3px rgba(0,200,160,0.2);
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { box-shadow: 0 0 0 3px rgba(0,200,160,0.2); }
-      50% { box-shadow: 0 0 0 6px rgba(0,200,160,0.05); }
-    }
-
-    /* ── SOBRE ── */
-    #sobre { background: var(--bg2); }
-
-    .sobre-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.4fr;
-      gap: 4rem;
-      align-items: start;
-    }
-
-    .sobre-info h2 {
-      font-size: clamp(1.8rem, 3.5vw, 2.4rem);
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 1.5rem;
-      letter-spacing: -0.02em;
-    }
-
-    .sobre-info p {
-      color: var(--text2);
-      font-size: 1rem;
-      line-height: 1.8;
-      margin-bottom: 1rem;
-      font-weight: 300;
-    }
-
-    .contact-items {
-      margin-top: 2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .contact-item {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-size: 0.9rem;
-      color: var(--text2);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
-    .contact-item:hover { color: var(--accent); }
-
-    .contact-icon {
-      width: 36px;
-      height: 36px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      font-size: 1rem;
-    }
-
-    .skills-block h3 {
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 1rem;
-    }
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .skill-pill {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 14px;
-      font-size: 0.85rem;
-      color: var(--text2);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .skill-pill span {
-      font-size: 1rem;
-    }
+    .hero-stats { display: flex; gap: 2.5rem; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
+    .hero-stat strong { display: block; font-family: 'Syne', sans-serif; font-size: 1.4rem; line-height: 1.3; }
+    .hero-stat span { font-size: 0.875rem; color: var(--text3); }
 
     /* ── SERVIÇOS ── */
-    #servicos { background: var(--bg); }
+    #servicos { background: var(--bg2); }
 
-    .section-header {
-      max-width: 560px;
-      margin-bottom: 3.5rem;
-    }
+    .publicos { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
 
-    .section-header h2 {
-      font-size: clamp(1.8rem, 3.5vw, 2.4rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text);
-      margin-bottom: 1rem;
-    }
-
-    .section-header p {
-      color: var(--text2);
-      font-size: 1rem;
-      font-weight: 300;
-      line-height: 1.8;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1px;
-      background: var(--border);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-    }
-
-    .service-card {
-      background: var(--bg2);
-      padding: 2rem;
-      transition: background 0.25s;
-      position: relative;
-    }
-
-    .service-card:hover { background: var(--surface); }
-
-    .service-icon {
-      width: 44px;
-      height: 44px;
-      background: rgba(0,200,160,0.1);
-      border: 1px solid rgba(0,200,160,0.2);
-      border-radius: 10px;
+    .publico h3 {
       display: flex;
       align-items: center;
-      justify-content: center;
+      gap: 12px;
       font-size: 1.2rem;
-      margin-bottom: 1.25rem;
+      font-weight: 700;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--accent);
     }
 
-    .service-card h3 {
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 0.6rem;
-    }
+    .publico ul { list-style: none; }
+    .publico li { border-bottom: 1px solid var(--border); }
 
-    .service-card p {
-      font-size: 0.88rem;
-      color: var(--text2);
-      line-height: 1.7;
-      font-weight: 300;
+    .caso {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      padding: 1.1rem 0;
+      text-decoration: none;
     }
+    .caso strong { display: block; font-size: 1.05rem; font-weight: 500; line-height: 1.4; margin-bottom: 3px; transition: color 0.2s; }
+    .caso-txt > span { display: block; font-size: 0.925rem; color: var(--text2); line-height: 1.55; }
+    .caso-ic { width: 20px; height: 20px; flex-shrink: 0; color: var(--text3); transition: color 0.2s; }
+    .caso:hover strong, .caso:hover .caso-ic { color: var(--accent); }
+
+    .servicos-fim { margin-top: 2.5rem; color: var(--text2); }
+    .servicos-fim a { color: var(--accent); text-underline-offset: 3px; }
+
+    /* ── COMO FUNCIONA ── */
+    .passos { list-style: none; counter-reset: passo; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+    .passos li { counter-increment: passo; }
+    .passos li::before {
+      content: counter(passo);
+      display: block;
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 2.4rem;
+      line-height: 1;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    .passos h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.6rem; }
+    .passos p { color: var(--text2); }
+
+    /* ── VALORES ── */
+    #valores { background: var(--bg2); }
+    .bloco-valores + .bloco-valores { margin-top: 4rem; }
+    .bloco-valores h3 { font-size: 1.2rem; font-weight: 700; }
+    .bloco-valores .para { color: var(--text2); margin: 0.35rem 0 1.5rem; }
+    .link { color: var(--accent); text-underline-offset: 3px; }
+    .link:hover { color: var(--text); }
+
+    .avulso { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    .avulso th, .avulso td { text-align: left; padding: 0.95rem 1rem 0.95rem 0; border-bottom: 1px solid var(--border); font-weight: 400; }
+    .avulso thead th { font-weight: 500; font-size: 1.05rem; border-bottom: 2px solid var(--accent); padding-top: 0; }
+    .avulso thead td { border-bottom: 2px solid var(--accent); }
+    .avulso tr > :last-child { padding-right: 0; }
+    .avulso tbody th { color: var(--text2); width: 40%; }
+    .avulso td { font-size: 1.1rem; font-weight: 500; white-space: nowrap; }
+    .avulso + p { margin-top: 1.25rem; }
+
+    .planos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; }
+    .plano { border-top: 2px solid var(--accent); padding-top: 1.25rem; display: flex; flex-direction: column; }
+    .plano h4 { font-size: 1.05rem; font-weight: 500; }
+    .plano .preco { font-size: 1.9rem; font-weight: 500; line-height: 1.3; margin: 0.35rem 0 1rem; }
+    .plano .preco small { font-size: 1rem; font-weight: 400; color: var(--text2); }
+    .plano ul { list-style: none; color: var(--text2); margin-bottom: 1.25rem; }
+    .plano li { padding: 0.3rem 0; }
+    .plano .link { margin-top: auto; align-self: flex-start; padding: 4px 0; }
+
+    .plano li:first-child { color: var(--text); font-weight: 500; }
+    .planos-nota { margin-top: 2rem; color: var(--text2); }
+    .valores-nota { margin-top: 3rem; max-width: 44rem; font-size: 0.95rem; color: var(--text2); }
+
+    /* ── SOBRE ── */
+    .sobre-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 4rem; }
+    .sobre-grid p { color: var(--text2); font-size: 1.05rem; line-height: 1.75; }
+    .sobre-grid p + p { margin-top: 1rem; }
 
     /* ── APPS ── */
     #apps { background: var(--bg2); }
-
-    .apps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .app-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 1.75rem;
-      text-decoration: none;
-      transition: border-color 0.2s, transform 0.2s;
-      display: block;
-    }
-
-    .app-card:hover {
-      border-color: var(--border2);
-      transform: translateY(-2px);
-    }
-
-    .app-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, var(--accent), var(--accent2));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.5rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .app-card h3 {
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 0.4rem;
-    }
-
-    .app-card p {
-      font-size: 0.85rem;
-      color: var(--text2);
-      line-height: 1.65;
-      font-weight: 300;
-      margin-bottom: 1rem;
-    }
-
-    .app-links {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .app-link {
-      font-size: 0.75rem;
-      color: var(--accent);
-      text-decoration: none;
-      background: rgba(0,200,160,0.08);
-      border: 1px solid rgba(0,200,160,0.2);
-      padding: 4px 10px;
-      border-radius: 6px;
-      transition: background 0.2s;
-    }
-
-    .app-link:hover { background: rgba(0,200,160,0.15); }
-
-    .app-badge {
-      display: inline-block;
-      font-size: 0.7rem;
-      font-weight: 500;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: rgba(0,200,160,0.08);
-      border: 1px solid rgba(0,200,160,0.2);
-      padding: 3px 8px;
-      border-radius: 100px;
-    }
-
-    /* ── CURRÍCULO ── */
-    #curriculo { background: var(--bg); }
-
-    .cv-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3rem;
-    }
-
-    .cv-col h3 {
-      font-size: 0.75rem;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1.5rem;
-      padding-bottom: 0.75rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .cv-entry {
-      display: flex;
-      gap: 1rem;
-      margin-bottom: 2rem;
-      position: relative;
-    }
-
-    .cv-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      margin-top: 6px;
-      flex-shrink: 0;
-      position: relative;
-    }
-
-    .cv-dot::after {
-      content: '';
-      position: absolute;
-      left: 3px;
-      top: 12px;
-      width: 2px;
-      height: calc(100% + 20px);
-      background: var(--border);
-    }
-
-    .cv-entry:last-child .cv-dot::after { display: none; }
-
-    .cv-entry-body .period {
-      font-size: 0.75rem;
-      color: var(--accent);
-      font-weight: 500;
-      letter-spacing: 0.05em;
-      margin-bottom: 4px;
-    }
-
-    .cv-entry-body .title {
-      font-family: 'Syne', sans-serif;
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--text);
-      margin-bottom: 2px;
-    }
-
-    .cv-entry-body .org {
-      font-size: 0.85rem;
-      color: var(--text3);
-      margin-bottom: 0.6rem;
-    }
-
-    .cv-entry-body p, .cv-entry-body ul {
-      font-size: 0.85rem;
-      color: var(--text2);
-      line-height: 1.7;
-      font-weight: 300;
-    }
-
-    .cv-entry-body ul {
-      padding-left: 1rem;
-    }
-
-    .cv-entry-body ul li { margin-bottom: 4px; }
-
-    .lang-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 8px 0;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.9rem;
-    }
-
-    .lang-row .lang-name { color: var(--text); }
-    .lang-row .lang-level { font-size: 0.8rem; color: var(--text3); }
+    .apps-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 4rem; }
+    .app { display: flex; gap: 1.25rem; align-items: flex-start; }
+    .app img { width: 56px; height: 56px; border-radius: 13px; object-fit: cover; flex-shrink: 0; }
+    .app h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.35rem; }
+    .app p { font-size: 0.95rem; color: var(--text2); line-height: 1.55; }
+    .app-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: 0.35rem; }
+    .app-links a { font-size: 0.9rem; color: var(--accent); text-underline-offset: 3px; padding: 6px 0; }
+    .app-links a:hover { color: var(--text); }
 
     /* ── CONTATO ── */
-    #contato { background: var(--bg2); }
+    .contato-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .contato-grid p { color: var(--text2); font-size: 1.05rem; margin-bottom: 1.75rem; }
 
-    .contato-grid {
-      display: flex;
-      flex-direction: column;
-      max-width: 560px;
-      margin: 0 auto;
-      align-items: center;
-      text-align: center;
-    }
+    .contato-lista { list-style: none; }
+    .contato-lista li { border-bottom: 1px solid var(--border); }
+    .contato-lista li:first-child { border-top: 1px solid var(--border); }
+    .contato-item { display: flex; align-items: center; gap: 1.1rem; padding: 1.1rem 0; text-decoration: none; }
+    .contato-item small { display: block; font-size: 0.875rem; color: var(--text3); }
+    a.contato-item .valor { transition: color 0.2s; }
+    a.contato-item:hover .valor { color: var(--accent); }
 
-    .contato-cards {
-      width: 100%;
-      text-align: left;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .contato-info h2 {
-      font-size: clamp(1.8rem, 3.5vw, 2.4rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text);
-      margin-bottom: 1rem;
-    }
-
-    .contato-info p {
-      color: var(--text2);
-      font-size: 1rem;
-      font-weight: 300;
-      line-height: 1.8;
-      margin-bottom: 2rem;
-    }
-
-    .contato-card {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 18px;
-      text-decoration: none;
-      transition: border-color 0.2s;
-    }
-
-    .contato-card:hover { border-color: var(--border2); }
-
-    .contato-card-icon {
-      width: 40px;
-      height: 40px;
-      background: rgba(0,200,160,0.1);
-      border: 1px solid rgba(0,200,160,0.2);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-      flex-shrink: 0;
-    }
-
-    .contato-card-text .label {
-      font-size: 0.75rem;
-      color: var(--text3);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    .contato-card-text .value {
-      font-size: 0.95rem;
-      color: var(--text);
-      font-weight: 400;
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      background: var(--bg);
-      border-top: 1px solid var(--border);
-      padding: 2.5rem 2rem;
-    }
-
+    /* ── RODAPÉ ── */
+    footer { border-top: 1px solid var(--border); padding: 2.5rem 2rem; }
     .footer-inner {
       max-width: 1040px;
       margin: 0 auto;
@@ -851,30 +399,11 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 1rem;
-    }
-
-    .footer-copy {
-      font-size: 0.8rem;
+      font-size: 0.875rem;
       color: var(--text3);
     }
-
-    .footer-copy strong {
-      color: var(--text2);
-      font-weight: 400;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 1.5rem;
-    }
-
-    .footer-links a {
-      font-size: 0.8rem;
-      color: var(--text3);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
+    .footer-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    .footer-links a { text-decoration: none; }
     .footer-links a:hover { color: var(--accent); }
 
     /* ── BOTÃO FLUTUANTE WHATSAPP ── */
@@ -887,78 +416,52 @@
       align-items: center;
       gap: 8px;
       background: #25d366;
-      color: #0a0c0f;
+      color: var(--bg);
       font-size: 0.9rem;
       font-weight: 500;
       text-decoration: none;
       padding: 12px 18px;
       border-radius: 100px;
       box-shadow: 0 8px 24px rgba(0,0,0,0.4);
-      transition: transform 0.2s, opacity 0.3s;
+      transition: opacity 0.3s, visibility 0.3s;
     }
+    .wa-float .ic { color: inherit; }
+    .wa-float.hidden { opacity: 0; visibility: hidden; }
 
-    .wa-float:hover { transform: translateY(-2px); }
-    .wa-float svg { width: 20px; height: 20px; flex-shrink: 0; }
-    .wa-float.hidden { opacity: 0; pointer-events: none; }
-
-    /* ── MOBILE ── */
-    .mobile-menu {
-      display: none;
-      position: fixed;
-      inset: 64px 0 0 0;
-      background: rgba(10,12,15,0.97);
-      backdrop-filter: blur(16px);
-      z-index: 99;
-      padding: 2rem;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .mobile-menu.open { display: flex; }
-
-    .mobile-menu a {
-      font-size: 1.1rem;
-      color: var(--text2);
-      text-decoration: none;
-      padding: 12px 16px;
-      border-radius: 10px;
-      transition: background 0.2s, color 0.2s;
-    }
-
-    .mobile-menu a:hover {
-      background: var(--surface);
-      color: var(--text);
+    /* ── CELULAR ── */
+    @media (max-width: 860px) {
+      h1 { font-size: clamp(2rem, 9.6vw, 3.75rem); }
+      .hero-content, .publicos, .sobre-grid, .contato-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .publicos { gap: 3rem; }
+      .passos { grid-template-columns: 1fr; gap: 2rem; }
+      .passos li { display: grid; grid-template-columns: 3.25rem 1fr; }
+      .passos li::before { grid-row: span 2; }
+      .sobre-grid { gap: 0.5rem; }
+      .planos { grid-template-columns: 1fr; gap: 2.5rem; }
+      .apps-grid { grid-template-columns: 1fr; gap: 2rem; }
     }
 
     @media (max-width: 768px) {
+      nav { padding: 0 1.25rem; }
       .nav-links { display: none; }
       .hamburger { display: flex; }
 
-      #hero { min-height: auto; padding-top: calc(64px + 3rem); }
-      .hero-content { grid-template-columns: 1fr; gap: 2.5rem; }
-      /* no celular o card aparece compacto, em vez de sumir */
-      .hero-card { padding: 1.5rem; }
-      .hero-card .hero-bio { display: none; }
-
-      .sobre-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-      .cv-grid { grid-template-columns: 1fr; gap: 2rem; }
-
       section { padding: 4rem 1.25rem; }
+      .section-header { margin-bottom: 2.25rem; }
+      #hero { min-height: auto; padding-top: calc(64px + 2.5rem); }
+      .hero-card { padding: 1.5rem; }
+
+      .avulso th, .avulso td { padding-right: 0.7rem; }
+      .avulso td { font-size: 1rem; }
 
       .wa-float { right: 16px; bottom: 16px; padding: 14px; }
       .wa-float .wa-label { display: none; }
+      footer { padding-bottom: 5.5rem; }
     }
 
-    /* ── ANIMATIONS ── */
-    .js .fade-in {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-
-    .js .fade-in.visible {
-      opacity: 1;
-      transform: none;
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
     }
   </style>
   <!-- SEO -->
@@ -986,16 +489,24 @@
 </head>
 <body>
 
+  <!-- ÍCONES (um único conjunto, usado na página toda) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></symbol>
+    <symbol id="i-empresa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v17M15 9h3a1 1 0 0 1 1 1v11M3 21h18M8.5 7.5h3M8.5 11.5h3M8.5 15.5h3"/></symbol>
+    <symbol id="i-casa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h13V9.5M10 20v-5.5h4V20"/></symbol>
+    <symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-local" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s7-6 7-11.5a7 7 0 0 0-14 0c0 5.5 7 11.5 7 11.5Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  </svg>
+
   <!-- NAV -->
-  <nav id="navbar">
-    <a href="#hero" class="nav-logo">
-      Connect<span>TI</span>
-    </a>
+  <nav id="navbar" aria-label="Principal">
+    <a href="#hero" class="nav-logo">Connect<span>TI</span></a>
     <ul class="nav-links">
-      <li><a href="#sobre">Sobre</a></li>
       <li><a href="#servicos">Serviços</a></li>
-      <li><a href="#apps">Apps</a></li>
-      <li><a href="#curriculo">Currículo</a></li>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#valores">Valores</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#apps">Meus apps</a></li>
       <li><a href="#contato" class="nav-cta">Contato</a></li>
     </ul>
     <button type="button" class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
@@ -1003,95 +514,46 @@
     </button>
   </nav>
 
-  <!-- MOBILE MENU -->
+  <!-- MENU NO CELULAR -->
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#sobre">Sobre</a>
     <a href="#servicos">Serviços</a>
-    <a href="#apps">Apps</a>
-    <a href="#curriculo">Currículo</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#valores">Valores</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#apps">Meus apps</a>
     <a href="#contato">Contato</a>
   </div>
 
-  <!-- HERO -->
+  <main>
+  <!-- INÍCIO -->
   <section id="hero">
     <div class="hero-grid-bg"></div>
-    <div class="hero-glow"></div>
     <div class="hero-content">
       <div>
-        <p class="hero-eyebrow">Consultoria de TI · Cotia, SP</p>
-        <h1>TI profissional para sua<br /><em>empresa ou residência</em><span class="h1-sub"> — sem precisar de um departamento.</span></h1>
-        <p class="hero-desc">
-          Suporte técnico, redes, sistemas e consultoria para micro e pequenas empresas — e residências — que precisam de TI profissional sem complexidade.
-        </p>
-        <div class="hero-actions">
-          <a href="#contato" class="btn-primary">→ Falar comigo</a>
-          <a href="#servicos" class="btn-secondary">Ver serviços</a>
+        <p class="hero-local">Consultoria de TI em Cotia, SP</p>
+        <h1>Deixe a tecnologia comigo.</h1>
+        <p class="hero-desc">Suporte técnico, redes, sistemas e sites para pequenas empresas e residências. Você fala direto com quem resolve, sem precisar entender de TI.</p>
+        <div class="hero-actions" id="heroActions">
+          <a href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda%20com%20TI." class="btn btn-primary" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+          <a href="#servicos" class="btn btn-secondary">Ver serviços</a>
         </div>
       </div>
       <div class="hero-card">
         <div class="status-dot">Disponível para novos clientes</div>
-        <div class="hero-avatar">
-          <!-- Adicione sua foto em: imagens/foto.jpg (ou .png, .webp) e ajuste o src abaixo -->
-          <img src="imagens/foto.jpg" alt="André Matos" onerror="this.parentNode.classList.add('no-photo')" />
-          <span class="avatar-fallback" aria-hidden="true">AM</span>
+        <div class="hero-id">
+          <div class="hero-avatar">
+            <img src="imagens/foto-perfil.jpg" alt="André Matos" width="96" height="96" onerror="this.parentNode.classList.add('no-photo')" />
+            <span class="avatar-fallback" aria-hidden="true">AM</span>
+          </div>
+          <div>
+            <h2>André Matos</h2>
+            <p class="role">Consultor de TI</p>
+          </div>
         </div>
-        <h3>André Matos</h3>
-        <p class="role">IT Manager · Consultor</p>
-        <p class="hero-bio" style="font-size:0.85rem; color:var(--text2); font-weight:300; line-height:1.7;">Profissional de TI com foco em atendimento personalizado para quem não tem departamento próprio.</p>
+        <p class="hero-bio">Atendimento pessoal para quem não tem um departamento de TI.</p>
         <div class="hero-stats">
-          <div class="hero-stat">
-            <div class="num">2012</div>
-            <div class="lbl">Atuando em TI desde</div>
-          </div>
-          <div class="hero-stat">
-            <div class="num">6</div>
-            <div class="lbl">Áreas de atuação</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SOBRE -->
-  <section id="sobre">
-    <div class="container">
-      <div class="sobre-grid fade-in">
-        <div class="sobre-info">
-          <div class="section-tag">Sobre mim</div>
-          <h2>Olá, sou o André</h2>
-          <p>
-            Sou profissional de Tecnologia da Informação com experiência em suporte técnico, infraestrutura de redes e sistemas. Atuo diretamente com micro e pequenas empresas que não têm um departamento de TI próprio — e também com residências — oferecendo atendimento personalizado e soluções sob medida.
-          </p>
-          <p>
-            Meu foco é garantir que a tecnologia funcione a seu favor: desde o suporte do dia a dia até a gestão completa de sistemas e fornecedores. Se precisar, posso assumir toda a parte técnica para que você possa focar no que realmente importa: o seu negócio.
-          </p>
-          <div class="contact-items">
-            <a href="http://wa.me/+5511963266344" class="contact-item" target="_blank" rel="noopener">
-              <div class="contact-icon">📱</div>
-              (11) 96326-6344
-            </a>
-            <a href="mailto:andre@connecti.com.br?subject=Vim pelo site, pode me ajudar?" class="contact-item">
-              <div class="contact-icon">✉️</div>
-              andre@connecti.com.br
-            </a>
-            <span class="contact-item">
-              <div class="contact-icon">📍</div>
-              Centro, Cotia - SP
-            </span>
-          </div>
-        </div>
-        <div class="skills-block">
-          <div class="section-tag" style="margin-bottom:1.5rem;">Habilidades</div>
-          <div class="skills-grid">
-            <div class="skill-pill"><span>🖥️</span> Suporte Técnico</div>
-            <div class="skill-pill"><span>🌐</span> Redes e Wi-Fi</div>
-            <div class="skill-pill"><span>🔒</span> Segurança Digital</div>
-            <div class="skill-pill"><span>⚙️</span> Administração de Sistemas</div>
-            <div class="skill-pill"><span>💾</span> Backup em Nuvem</div>
-            <div class="skill-pill"><span>🌍</span> Sites e Hospedagem</div>
-            <div class="skill-pill"><span>🔧</span> Hardware</div>
-            <div class="skill-pill"><span>📊</span> ERP / Software</div>
-          </div>
+          <div class="hero-stat"><strong>14 anos</strong><span>de experiência em TI</span></div>
+          <div class="hero-stat"><strong>Desde 2014</strong><span>à frente da Connect</span></div>
         </div>
       </div>
     </div>
@@ -1100,42 +562,170 @@
   <!-- SERVIÇOS -->
   <section id="servicos">
     <div class="container">
-      <div class="section-header fade-in">
-        <div class="section-tag">Serviços</div>
-        <h2>O que posso fazer por você</h2>
-        <p>Soluções completas de TI para empresas e residências que precisam de tecnologia funcionando, sem complicação.</p>
+      <div class="section-header">
+        <h2>O que está te atrapalhando?</h2>
+        <p>Toque no que mais parece com o seu caso. O WhatsApp abre com a mensagem pronta.</p>
       </div>
-      <div class="services-grid fade-in">
-        <div class="service-card">
-          <div class="service-icon">🖥️</div>
-          <h3>Suporte Técnico</h3>
-          <p>Atendimento remoto ou presencial para e-mails, internet, Wi-Fi, backup, segurança e muito mais. Rápido e sem enrolação.</p>
+      <div class="publicos">
+        <div class="publico">
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-empresa"/></svg>Na empresa</h3>
+          <ul>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20empresa%3A%20ningu%C3%A9m%20cuida%20da%20TI%20por%20aqui." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>Ninguém cuida da TI por aqui</strong><span>Assumo o suporte do dia a dia, os sistemas e a conversa com os fornecedores.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20empresa%3A%20a%20rede%20cai%20ou%20est%C3%A1%20lenta." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>A rede cai ou está lenta</strong><span>Projeto, configuração e manutenção de redes, Wi-Fi, switches e servidores.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20empresa%3A%20o%20sistema%20ou%20o%20e-mail%20est%C3%A1%20dando%20problema." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>O sistema ou o e-mail dá problema</strong><span>Instalação, configuração e manutenção de ERP, e-mail corporativo e programas.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20empresa%3A%20quero%20proteger%20os%20dados%20com%20backup%20e%20seguran%C3%A7a." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>E se eu perder os dados da empresa?</strong><span>Backup em nuvem, controle de acesso e segurança digital.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20empresa%3A%20preciso%20de%20um%20site." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>Preciso de um site</strong><span>Sites institucionais e lojas virtuais, com hospedagem, domínio e e-mail.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20empresa%3A%20preciso%20de%20treinamento%20para%20a%20equipe." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>A equipe se enrola com as ferramentas</strong><span>Treinamento prático de Office, e-mail, nuvem, segurança e sistemas internos.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+          </ul>
         </div>
-        <div class="service-card">
-          <div class="service-icon">🌍</div>
-          <h3>Sites e Hospedagem Web</h3>
-          <p>Sites institucionais, corporativos e lojas virtuais com visual profissional. Hospedagem confiável e com ótimo custo-benefício.</p>
+        <div class="publico">
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-casa"/></svg>Em casa</h3>
+          <ul>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20casa%3A%20o%20Wi-Fi%20n%C3%A3o%20pega%20na%20casa%20toda." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>O Wi-Fi não pega na casa toda</strong><span>Ajuste do roteador e da rede para o sinal chegar onde você usa.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20casa%3A%20o%20computador%20est%C3%A1%20lento." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>O computador está lento</strong><span>Manutenção e upgrade de Windows e Mac, ou montagem de um novo.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20casa%3A%20quero%20fazer%20backup%20das%20minhas%20fotos%20e%20arquivos." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>Tenho medo de perder fotos e arquivos</strong><span>Backup configurado e testado, para você conseguir recuperar o que importa.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20casa%3A%20a%20impressora%20ou%20o%20e-mail%20parou%20de%20funcionar." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>A impressora ou o e-mail parou</strong><span>Suporte remoto ou presencial para voltar a funcionar.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20casa%3A%20comprei%20um%20aparelho%20e%20preciso%20de%20ajuda%20para%20configurar." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>Comprei um aparelho e não sei configurar</strong><span>Computador, celular, TV ou roteador prontos para usar.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+            <li><a class="caso" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site.%20%C3%89%20para%20a%20minha%20casa%3A%20quero%20revisar%20a%20seguran%C3%A7a%20das%20minhas%20contas." target="_blank" rel="noopener">
+              <span class="caso-txt"><strong>Minhas contas estão seguras?</strong><span>Revisão de senhas, acessos e atualizações dos seus aparelhos.</span></span>
+              <svg class="caso-ic" aria-hidden="true"><use href="#i-wa"/></svg>
+            </a></li>
+          </ul>
         </div>
-        <div class="service-card">
-          <div class="service-icon">⚙️</div>
-          <h3>Software e Sistemas</h3>
-          <p>Instalação, configuração e manutenção de softwares, sistemas ERP, e-mails e aplicações. Windows, macOS e iOS.</p>
+      </div>
+      <p class="servicos-fim">Não achou o seu caso? <a href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda%20com%20TI." target="_blank" rel="noopener">Me conta o que está acontecendo</a>.</p>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona">
+    <div class="container">
+      <div class="section-header">
+        <h2>Como funciona</h2>
+      </div>
+      <ol class="passos">
+        <li>
+          <h3>Você me chama</h3>
+          <p>Conta pelo WhatsApp o que está acontecendo, do seu jeito. Não precisa saber o nome técnico.</p>
+        </li>
+        <li>
+          <h3>Eu explico e passo a estimativa</h3>
+          <p>Digo o que precisa ser feito, quanto tempo deve levar e quanto deve custar. Só começo depois do seu ok.</p>
+        </li>
+        <li>
+          <h3>Eu resolvo</h3>
+          <p>De forma remota ou presencial, em Cotia e região. No fim, você sabe o que foi feito e como evitar que volte.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- VALORES -->
+  <section id="valores">
+    <div class="container">
+      <div class="section-header">
+        <h2>Quanto custa</h2>
+        <p>Chame só quando precisar ou tenha suporte o mês todo.</p>
+      </div>
+
+      <div class="bloco-valores">
+        <h3>Atendimento avulso</h3>
+        <p class="para">Para empresas e residências.</p>
+        <table class="avulso">
+          <thead>
+            <tr><td></td><th scope="col">Remoto</th><th scope="col">Presencial</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Primeira hora</th><td>R$ 90</td><td>R$ 130</td></tr>
+            <tr><th scope="row">Cada hora a mais</th><td>R$ 50</td><td>R$ 90</td></tr>
+            <tr><th scope="row">Mais de 4 horas</th><td>R$ 240 fixo</td><td>R$ 450 fixo</td></tr>
+          </tbody>
+        </table>
+        <p><a class="link" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20atendimento%20avulso." target="_blank" rel="noopener">Pedir um atendimento</a></p>
+      </div>
+
+      <div class="bloco-valores">
+        <h3>Plano mensal</h3>
+        <p class="para">Para empresas que precisam de suporte contínuo.</p>
+        <div class="planos">
+          <div class="plano">
+            <h4>Plano Básico</h4>
+            <p class="preco">R$ 600<small> por mês</small></p>
+            <ul>
+              <li>Até 10 computadores</li>
+              <li>Suporte remoto sem limite de chamados</li>
+            </ul>
+            <a class="link" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20Plano%20B%C3%A1sico%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Falar sobre o Plano Básico</a>
+          </div>
+          <div class="plano">
+            <h4>Plano Intermediário</h4>
+            <p class="preco">R$ 1.200<small> por mês</small></p>
+            <ul>
+              <li>Até 15 computadores</li>
+              <li>Suporte remoto sem limite de chamados</li>
+              <li>Até 2 visitas por mês, de até 2 horas cada</li>
+            </ul>
+            <a class="link" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20Plano%20Intermedi%C3%A1rio%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Falar sobre o Plano Intermediário</a>
+          </div>
+          <div class="plano">
+            <h4>Plano Avançado</h4>
+            <p class="preco">R$ 2.000<small> por mês</small></p>
+            <ul>
+              <li>Até 25 computadores</li>
+              <li>Suporte remoto sem limite de chamados</li>
+              <li>Até 4 visitas por mês, de até 2 horas cada</li>
+              <li>Monitoramento proativo</li>
+            </ul>
+            <a class="link" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20Plano%20Avan%C3%A7ado%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Falar sobre o Plano Avançado</a>
+          </div>
         </div>
-        <div class="service-card">
-          <div class="service-icon">🌐</div>
-          <h3>Redes</h3>
-          <p>Consultoria, implementação, configuração e manutenção de redes. Infraestrutura de servidores, switches e protocolos com segurança.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🔧</div>
-          <h3>Hardware</h3>
-          <p>Montagem, atualização e manutenção de computadores, estações de trabalho e servidores. Eficiência e estabilidade garantidas.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🎓</div>
-          <h3>Treinamento & Capacitação</h3>
-          <p>Ensino prático para você e sua equipe usarem melhor as ferramentas do dia a dia: Office, e-mail, nuvem, segurança e sistemas internos.</p>
-        </div>
+        <p class="planos-nota">Atendimento em horário comercial. Tem mais computadores ou precisa de mais visitas? <a class="link" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20preciso%20de%20um%20plano%20sob%20medida%20para%20a%20minha%20empresa." target="_blank" rel="noopener">Monto um plano sob medida</a>.</p>
+      </div>
+
+      <p class="valores-nota">Sites, projetos de rede e treinamentos têm orçamento próprio. Peças, equipamentos e licenças são cobrados à parte.</p>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="container sobre-grid">
+      <h2>Olá, sou o André</h2>
+      <div>
+        <p>Cuido da tecnologia de pequenas empresas que não têm um departamento de TI e também de residências. Vai do suporte do dia a dia até a gestão completa de sistemas e fornecedores. Se precisar, assumo toda a parte técnica para você focar no seu negócio.</p>
+        <p>Atuo em TI desde 2012, sou formado em Gestão da TI e toco a Connect desde 2014.</p>
       </div>
     </div>
   </section>
@@ -1143,214 +733,96 @@
   <!-- APPS -->
   <section id="apps">
     <div class="container">
-      <div class="section-header fade-in">
-        <div class="section-tag">Projetos · Apps</div>
-        <h2>Meus Projetos</h2>
-        <p>Apps e sistemas desenvolvidos e publicados por mim.</p>
+      <div class="section-header">
+        <h2>Meus projetos pessoais</h2>
+        <p>Quatro apps que criei por conta própria e publiquei nas lojas.</p>
       </div>
-
-      <div class="apps-grid fade-in">
-
-        <div class="app-card">
-          <div class="app-icon" style="background:none; border:none; padding:0; overflow:hidden;">
-            <img src="imagens/logo-7030.jpg" alt="70/30 App" style="width:100%; height:100%; object-fit:cover; border-radius:14px;" />
-          </div>
-          <span class="app-badge">Disponível · iPhone e Android</span>
-          <h3 style="margin-top:0.75rem;">70/30 App — A regra que muda sua vida financeira</h3>
-          <p>Uma regra simples. Quatro categorias. Zero complicação.
-        O método 70/30 divide sua renda entre o presente e o futuro —
-        e o 70/30 App torna esse controle simples no dia a dia, no iPhone e no Android.</p>
-          <div class="app-links">
-            <a href="https://apps.apple.com/br/app/70-30app-controle-financeiro/id6769233183" class="app-link" target="_blank" rel="noopener">App Store ↗</a>
-            <a href="https://play.google.com/store/apps/details?id=cnnct.ti.financeapp" class="app-link" target="_blank" rel="noopener">Google Play ↗</a>
-            <a href="https://70-30app.com.br" class="app-link" target="_blank" rel="noopener">Saiba mais ↗</a>
-          </div>
-        </div>
-
-        <div class="app-card">
-          <div class="app-icon" style="background:none; border:none; padding:0; overflow:hidden;">
-            <img src="imagens/control-icon.png" alt="Control" style="width:100%; height:100%; object-fit:cover; border-radius:14px;" />
-          </div>
-          <span class="app-badge">Disponível · iPhone e Android</span>
-          <h3 style="margin-top:0.75rem;">Control — Gastos, orçamento e cartões</h3>
-          <p>Crie suas próprias categorias, defina um limite por mês e acompanhe tudo no resumo. Controle faturas de cartão, inclusive gastos de outras pessoas no seu cartão, no iPhone e no Android.</p>
-          <div class="app-links">
-            <a href="https://apps.apple.com/br/app/id6843895254" class="app-link" target="_blank" rel="noopener">App Store ↗</a>
-            <a href="https://play.google.com/store/apps/details?id=cnnct.ti.control" class="app-link" target="_blank" rel="noopener">Google Play ↗</a>
-            <a href="/control/" class="app-link">Saiba mais ↗</a>
-          </div>
-        </div>
-
-        <div class="app-card">
-          <div class="app-icon" style="background:none; border:none; padding:0; overflow:hidden;">
-            <img src="imagens/Calculadora-icon.svg" alt="Calculadora Privé" style="width:100%; height:100%; object-fit:cover; border-radius:14px;" />
-          </div>
-          <a href="https://apps.apple.com/br/app/calculadora-priv%C3%A9/id6800547443" target="_blank" rel="noopener" class="app-badge" style="text-decoration:none;">Disponível · App Store ↗</a>
-          <h3 style="margin-top:0.75rem;">Calculadora Privé — Proteja seus apps</h3>
-          <p>Uma calculadora comum por fora. Por dentro, você decide quais aplicativos ficam fora da tela de início, revelados apenas com o seu código.</p>
-          <div class="app-links">
-            <a href="/calculadora/" class="app-link">Saiba mais ↗</a>
-            <a href="https://apps.apple.com/br/app/calculadora-priv%C3%A9/id6800547443" class="app-link" target="_blank" rel="noopener">App Store ↗</a>
-          </div>
-        </div>
-
-        <div class="app-card">
-          <div class="app-icon" style="background:none; border:none; padding:0; overflow:hidden;">
-            <img src="imagens/Portrait-logo.png" alt="Portrait App" style="width:100%; height:100%; object-fit:cover; border-radius:14px;" />
-          </div>
-          <a href="https://apps.apple.com/br/app/portrait/id6770642502" target="_blank" rel="noopener" class="app-badge" style="text-decoration:none;">Disponível · App Store ↗</a>
-          <h3 style="margin-top:0.75rem;">Portrait — Porta-Retratos Digital</h3>
-          <p>Transforme seu iPad antigo em um lindo porta-retratos digital.<br>Portrait exibe suas fotos e vídeos favoritos em um slideshow automático elegante, perfeito para decorar sua casa, escritório ou presentear.</p>
-          <div class="app-links">
-            <a href="/portrait/" class="app-link">Saiba mais ↗</a>
-            <a href="https://apps.apple.com/br/app/portrait/id6770642502" class="app-link" target="_blank" rel="noopener">App Store ↗</a>
-          </div>
-        </div>
-        
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CURRÍCULO -->
-  <section id="curriculo">
-    <div class="container">
-      <div class="section-header fade-in">
-        <div class="section-tag">Currículo</div>
-        <h2>Experiência &amp; Formação</h2>
-      </div>
-      <div class="cv-grid fade-in">
-        <div class="cv-col">
-          <h3>Experiência Profissional</h3>
-          <div class="cv-entry">
-            <div class="cv-dot"></div>
-            <div class="cv-entry-body">
-              <div class="period">2014 – Atual</div>
-              <div class="title">Consultor de TI</div>
-              <div class="org">Connect Soluções em TI · Cotia, Brasil</div>
-              <ul>
-                <li>Integração de produtos e serviços de TI para MPEs e residências.</li>
-                <li>Consultoria, implementação e administração de redes e servidores.</li>
-                <li>Soluções em ERP, e-mails, websites, nuvem e segurança digital.</li>
-              </ul>
+      <div class="apps-grid">
+        <article class="app">
+          <img src="imagens/logo-7030.jpg" alt="" width="56" height="56" loading="lazy" />
+          <div>
+            <h3>70/30 App</h3>
+            <p>Controle financeiro com uma regra simples: dividir a renda entre o presente e o futuro.</p>
+            <div class="app-links">
+              <a href="https://70-30app.com.br" target="_blank" rel="noopener" aria-label="70/30 App: Conhecer">Conhecer</a>
+              <a href="https://apps.apple.com/br/app/70-30app-controle-financeiro/id6769233183" target="_blank" rel="noopener" aria-label="70/30 App: App Store">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=cnnct.ti.financeapp" target="_blank" rel="noopener" aria-label="70/30 App: Google Play">Google Play</a>
             </div>
           </div>
-          <div class="cv-entry">
-            <div class="cv-dot"></div>
-            <div class="cv-entry-body">
-              <div class="period">2012 – 2014</div>
-              <div class="title">Administrador de Redes</div>
-              <div class="org">Construgar Construtora · São Paulo, Brasil</div>
-              <ul>
-                <li>Monitoramento e manutenção da infraestrutura de TI.</li>
-                <li>Instalação e configuração de redes, roteadores e switches.</li>
-                <li>Segurança e integridade de dados e sistemas.</li>
-              </ul>
+        </article>
+        <article class="app">
+          <img src="imagens/control-icon.png" alt="" width="56" height="56" loading="lazy" />
+          <div>
+            <h3>Control</h3>
+            <p>Gastos, orçamento e faturas de cartão, com as categorias que você criar.</p>
+            <div class="app-links">
+              <a href="/control/" aria-label="Control: Conhecer">Conhecer</a>
+              <a href="https://apps.apple.com/br/app/id6843895254" target="_blank" rel="noopener" aria-label="Control: App Store">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=cnnct.ti.control" target="_blank" rel="noopener" aria-label="Control: Google Play">Google Play</a>
             </div>
           </div>
-
-          <h3 style="margin-top:2.5rem;">Idiomas</h3>
-          <div class="lang-row">
-            <span class="lang-name">Português</span>
-            <span class="lang-level">Nativo</span>
-          </div>
-          <div class="lang-row">
-            <span class="lang-name">Inglês</span>
-            <span class="lang-level">Intermediário / Técnico</span>
-          </div>
-          <div class="lang-row" style="border-bottom:none;">
-            <span class="lang-name">Espanhol</span>
-            <span class="lang-level">Básico</span>
-          </div>
-        </div>
-
-        <div class="cv-col">
-          <h3>Formação Acadêmica</h3>
-          <div class="cv-entry">
-            <div class="cv-dot"></div>
-            <div class="cv-entry-body">
-              <div class="period">2019 – 2022</div>
-              <div class="title">Superior em Gestão da TI</div>
-              <div class="org">Universidade Anhembi Morumbi · São Paulo</div>
-              <p>Planejamento e administração de ambientes de TI, infraestrutura, segurança e sistemas alinhados ao negócio.</p>
+        </article>
+        <article class="app">
+          <img src="imagens/Calculadora-icon.svg" alt="" width="56" height="56" loading="lazy" />
+          <div>
+            <h3>Calculadora Privé</h3>
+            <p>Uma calculadora por fora. Por dentro, esconde os apps que você escolher.</p>
+            <div class="app-links">
+              <a href="/calculadora/" aria-label="Calculadora Privé: Conhecer">Conhecer</a>
+              <a href="https://apps.apple.com/br/app/calculadora-priv%C3%A9/id6800547443" target="_blank" rel="noopener" aria-label="Calculadora Privé: App Store">App Store</a>
             </div>
           </div>
-          <div class="cv-entry">
-            <div class="cv-dot"></div>
-            <div class="cv-entry-body">
-              <div class="period">2014 – 2016</div>
-              <div class="title">Redes de Computadores</div>
-              <div class="org">IBTA · São Paulo</div>
-              <p>Implantação, configuração e manutenção de redes, com foco em conectividade, segurança e infraestrutura.</p>
+        </article>
+        <article class="app">
+          <img src="imagens/Portrait-icon.png" alt="" width="56" height="56" loading="lazy" />
+          <div>
+            <h3>Portrait</h3>
+            <p>Transforma um iPad antigo em porta-retratos digital, com fotos e vídeos.</p>
+            <div class="app-links">
+              <a href="/portrait/" aria-label="Portrait: Conhecer">Conhecer</a>
+              <a href="https://apps.apple.com/br/app/portrait/id6770642502" target="_blank" rel="noopener" aria-label="Portrait: App Store">App Store</a>
             </div>
           </div>
-          <div class="cv-entry">
-            <div class="cv-dot"></div>
-            <div class="cv-entry-body">
-              <div class="period">2012 – 2013</div>
-              <div class="title">Análise e Desenvolvimento de Sistemas</div>
-              <div class="org">UniÍtalo · São Paulo</div>
-              <p>Desenvolvimento de software, banco de dados e lógica de programação para ambientes corporativos.</p>
-            </div>
-          </div>
-        </div>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- CONTATO -->
   <section id="contato">
-    <div class="container">
-      <div class="contato-grid fade-in">
-        <div class="contato-info">
-          <div class="section-tag">Contato</div>
-          <h2>Vamos conversar?</h2>
-          <p>Se a tecnologia está te atrapalhando em vez de ajudar, me chama. Atendo em Cotia, região e também remotamente.</p>
-          <div class="contato-cards">
-            <a href="http://wa.me/+5511963266344" class="contato-card" target="_blank" rel="noopener">
-              <div class="contato-card-icon">📱</div>
-              <div class="contato-card-text">
-                <div class="label">WhatsApp</div>
-                <div class="value">(11) 96326-6344</div>
-              </div>
-            </a>
-            <a href="mailto:andre@connecti.com.br?subject=Vim pelo site, pode me ajudar?" class="contato-card">
-              <div class="contato-card-icon">✉️</div>
-              <div class="contato-card-text">
-                <div class="label">E-mail</div>
-                <div class="value">andre@connecti.com.br</div>
-              </div>
-            </a>
-            <span class="contato-card">
-              <div class="contato-card-icon">📍</div>
-              <div class="contato-card-text">
-                <div class="label">Localização</div>
-                <div class="value">Centro, Cotia – SP</div>
-              </div>
-            </span>
-          </div>
-        </div>
+    <div class="container contato-grid">
+      <div>
+        <h2>Vamos conversar?</h2>
+        <p>Se a tecnologia está te atrapalhando em vez de ajudar, me chama. Atendo em Cotia, região e também remotamente.</p>
+        <a href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda%20com%20TI." class="btn btn-primary" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
       </div>
+      <ul class="contato-lista">
+        <li><a class="contato-item" href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda%20com%20TI." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span><small>WhatsApp</small><span class="valor">(11) 96326-6344</span></span></a></li>
+        <li><a class="contato-item" href="mailto:andre@connecti.com.br?subject=Vim%20pelo%20site%2C%20pode%20me%20ajudar%3F"><svg class="ic" aria-hidden="true"><use href="#i-email"/></svg><span><small>E-mail</small><span class="valor">andre@connecti.com.br</span></span></a></li>
+        <li><div class="contato-item"><svg class="ic" aria-hidden="true"><use href="#i-local"/></svg><span><small>Localização</small><span class="valor">Centro, Cotia – SP</span></span></div></li>
+      </ul>
     </div>
   </section>
+  </main>
 
-  <!-- FOOTER -->
+  <!-- RODAPÉ -->
   <footer>
     <div class="footer-inner">
-      <p class="footer-copy">2026 <strong>André Matos</strong> · Connect Soluções em TI · Cotia, SP</p>
+      <p>© <span id="ano">2026</span> Connect Soluções em TI, Cotia, SP</p>
       <div class="footer-links">
-        <a href="#sobre">Sobre</a>
         <a href="#servicos">Serviços</a>
-        <a href="#apps">Apps</a>
-        <a href="#curriculo">Currículo</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#valores">Valores</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#apps">Meus apps</a>
         <a href="#contato">Contato</a>
       </div>
     </div>
   </footer>
 
   <!-- BOTÃO FLUTUANTE WHATSAPP -->
-  <a href="http://wa.me/+5511963266344" class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
+  <a href="https://wa.me/5511963266344?text=Ol%C3%A1%2C%20Andr%C3%A9%21%20Vim%20pelo%20site%20e%20preciso%20de%20ajuda%20com%20TI." class="wa-float hidden" id="waFloat" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+    <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>
     <span class="wa-label">Chamar no WhatsApp</span>
   </a>
 
@@ -1373,29 +845,24 @@
 
     document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.12 });
+    document.getElementById('ano').textContent = new Date().getFullYear();
 
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-    // esconde o botão flutuante quando a seção de contato já está na tela
+    // esconde o botão flutuante quando já há outro botão de WhatsApp na tela
     const waFloat = document.getElementById('waFloat');
-    new IntersectionObserver(entries => {
-      waFloat.classList.toggle('hidden', entries[0].isIntersecting);
-    }, { threshold: 0.3 }).observe(document.getElementById('contato'));
+    const naTela = new Set();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => e.isIntersecting ? naTela.add(e.target) : naTela.delete(e.target));
+      waFloat.classList.toggle('hidden', naTela.size > 0);
+    }, { threshold: 0.2 });
+    ['heroActions', 'contato'].forEach(id => observer.observe(document.getElementById(id)));
 
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav-links a');
     window.addEventListener('scroll', () => {
       let current = '';
-      sections.forEach(s => {
-        if (window.scrollY >= s.offsetTop - 100) current = s.id;
-      });
-      navLinks.forEach(a => {
-        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
-      });
-    });
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current && !a.classList.contains('nav-cta')));
+    }, { passive: true });
   </script>
 </body>
 </html>
